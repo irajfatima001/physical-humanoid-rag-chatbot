@@ -1,0 +1,54 @@
+{
+  "id": "syllabus",
+  "title": "Syllabus",
+  "description": "Course syllabus for Physical AI & Humanoid Robotics",
+  "source": "@site/docs/syllabus.md",
+  "sourceDirName": ".",
+  "slug": "/syllabus",
+  "permalink": "/syllabus",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/syllabus.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "syllabus",
+      "permalink": "/tags/syllabus"
+    },
+    {
+      "inline": true,
+      "label": "curriculum",
+      "permalink": "/tags/curriculum"
+    },
+    {
+      "inline": true,
+      "label": "course-plan",
+      "permalink": "/tags/course-plan"
+    },
+    {
+      "inline": true,
+      "label": "learning",
+      "permalink": "/tags/learning"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Syllabus",
+    "description": "Course syllabus for Physical AI & Humanoid Robotics",
+    "tags": [
+      "syllabus",
+      "curriculum",
+      "course-plan",
+      "learning"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "About",
+    "permalink": "/about"
+  },
+  "next": {
+    "title": "Learning Outcomes",
+    "permalink": "/learning-outcomes"
+  }
+}

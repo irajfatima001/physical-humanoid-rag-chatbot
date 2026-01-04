@@ -1,0 +1,60 @@
+{
+  "id": "module-2-chapter-4-unity-high-fidelity",
+  "title": "Module 2 Chapter 4 - Unity High-Fidelity Simulation",
+  "description": "Advanced Unity simulation techniques for robotics",
+  "source": "@site/docs/module-2-chapter-4-unity-high-fidelity.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-chapter-4-unity-high-fidelity",
+  "permalink": "/module-2-chapter-4-unity-high-fidelity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-chapter-4-unity-high-fidelity.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "high-fidelity",
+      "permalink": "/tags/high-fidelity"
+    },
+    {
+      "inline": true,
+      "label": "visualization",
+      "permalink": "/tags/visualization"
+    },
+    {
+      "inline": true,
+      "label": "xr",
+      "permalink": "/tags/xr"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 2 Chapter 4 - Unity High-Fidelity Simulation",
+    "description": "Advanced Unity simulation techniques for robotics",
+    "tags": [
+      "unity",
+      "simulation",
+      "high-fidelity",
+      "visualization",
+      "xr"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 Chapter 3 - Sensor Simulation",
+    "permalink": "/module-2-chapter-3-sensor-simulation"
+  },
+  "next": {
+    "title": "Module 2 - Lesson 1 - Introduction to Digital Twins",
+    "permalink": "/module-2-lesson-1-digital-twins-intro"
+  }
+}

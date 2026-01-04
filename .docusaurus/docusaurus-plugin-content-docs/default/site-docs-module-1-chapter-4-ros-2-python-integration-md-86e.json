@@ -1,0 +1,60 @@
+{
+  "id": "module-1-chapter-4-ros2-python-integration",
+  "title": "Module 1 Chapter 4 - ROS2 Python Integration",
+  "description": "Advanced Python development for ROS2 robotics applications",
+  "source": "@site/docs/module-1-chapter-4-ros2-python-integration.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-chapter-4-ros2-python-integration",
+  "permalink": "/module-1-chapter-4-ros2-python-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-chapter-4-ros2-python-integration.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "python",
+      "permalink": "/tags/python"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "development",
+      "permalink": "/tags/development"
+    },
+    {
+      "inline": true,
+      "label": "programming",
+      "permalink": "/tags/programming"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 Chapter 4 - ROS2 Python Integration",
+    "description": "Advanced Python development for ROS2 robotics applications",
+    "tags": [
+      "ros2",
+      "python",
+      "integration",
+      "development",
+      "programming"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Chapter 3 - URDF for Humanoids",
+    "permalink": "/module-1-chapter-3-urdf-for-humanoids"
+  },
+  "next": {
+    "title": "Lesson 1.1 - ROS2 Introduction",
+    "permalink": "/module-1-lesson-1-ros2-intro"
+  }
+}

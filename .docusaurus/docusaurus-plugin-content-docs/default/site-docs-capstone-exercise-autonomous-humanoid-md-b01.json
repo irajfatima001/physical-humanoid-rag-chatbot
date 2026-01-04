@@ -1,0 +1,56 @@
+{
+  "id": "capstone-exercise-autonomous-humanoid",
+  "title": "Capstone Exercise - Autonomous Humanoid Simulation",
+  "description": "Advanced capstone exercise integrating all course concepts for humanoid robotics",
+  "source": "@site/docs/capstone-exercise-autonomous-humanoid.md",
+  "sourceDirName": ".",
+  "slug": "/capstone-exercise-autonomous-humanoid",
+  "permalink": "/capstone-exercise-autonomous-humanoid",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/capstone-exercise-autonomous-humanoid.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "capstone",
+      "permalink": "/tags/capstone"
+    },
+    {
+      "inline": true,
+      "label": "exercise",
+      "permalink": "/tags/exercise"
+    },
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Capstone Exercise - Autonomous Humanoid Simulation",
+    "description": "Advanced capstone exercise integrating all course concepts for humanoid robotics",
+    "tags": [
+      "capstone",
+      "exercise",
+      "humanoid",
+      "simulation",
+      "integration"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Capstone Lesson - Multi-module Integration",
+    "permalink": "/capstone-lesson-integration"
+  }
+}

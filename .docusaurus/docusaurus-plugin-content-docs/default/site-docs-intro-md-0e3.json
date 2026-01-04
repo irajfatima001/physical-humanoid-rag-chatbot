@@ -1,0 +1,50 @@
+{
+  "id": "intro",
+  "title": "Introduction",
+  "description": "Introduction to Physical AI and Humanoid Robotics",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/intro.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "introduction",
+      "permalink": "/tags/introduction"
+    },
+    {
+      "inline": true,
+      "label": "physical-ai",
+      "permalink": "/tags/physical-ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Introduction",
+    "description": "Introduction to Physical AI and Humanoid Robotics",
+    "tags": [
+      "introduction",
+      "physical-ai",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "next": {
+    "title": "About",
+    "permalink": "/about"
+  }
+}

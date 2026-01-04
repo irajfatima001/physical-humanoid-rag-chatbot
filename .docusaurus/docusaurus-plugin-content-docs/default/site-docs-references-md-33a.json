@@ -1,0 +1,48 @@
+{
+  "id": "references",
+  "title": "References",
+  "description": "References and resources for Physical AI & Humanoid Robotics",
+  "source": "@site/docs/references.md",
+  "sourceDirName": ".",
+  "slug": "/references",
+  "permalink": "/references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/references.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "references",
+      "permalink": "/tags/references"
+    },
+    {
+      "inline": true,
+      "label": "resources",
+      "permalink": "/tags/resources"
+    },
+    {
+      "inline": true,
+      "label": "bibliography",
+      "permalink": "/tags/bibliography"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "References",
+    "description": "References and resources for Physical AI & Humanoid Robotics",
+    "tags": [
+      "references",
+      "resources",
+      "bibliography"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Vision-Language-Action (VLA) Overview",
+    "permalink": "/vla-overview"
+  },
+  "next": {
+    "title": "Week-by-Week Curriculum",
+    "permalink": "/week-by-week"
+  }
+}

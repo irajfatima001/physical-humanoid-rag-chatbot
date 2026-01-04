@@ -1,0 +1,28 @@
+{
+  "id": "module-1-exercise-2-service",
+  "title": "Exercise 1.2 - Service Integration",
+  "description": "Objective",
+  "source": "@site/docs/module-1-exercise-2-service.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-exercise-2-service",
+  "permalink": "/module-1-exercise-2-service",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-exercise-2-service.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "title": "Exercise 1.2 - Service Integration",
+    "sidebar_position": 8
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Exercise 1.1 - Basic Publisher/Subscriber",
+    "permalink": "/module-1-exercise-1-pub-sub"
+  },
+  "next": {
+    "title": "Module 1 Exercises - ROS2 Practical Applications",
+    "permalink": "/module-1-exercises"
+  }
+}

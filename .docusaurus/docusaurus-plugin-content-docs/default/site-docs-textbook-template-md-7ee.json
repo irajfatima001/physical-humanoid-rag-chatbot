@@ -1,0 +1,33 @@
+{
+  "id": "textbook-template",
+  "title": "Title",
+  "description": "Brief description of content",
+  "source": "@site/docs/textbook-template.md",
+  "sourceDirName": ".",
+  "slug": "/textbook-template",
+  "permalink": "/textbook-template",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/textbook-template.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "relevant",
+      "permalink": "/tags/relevant"
+    },
+    {
+      "inline": true,
+      "label": "tags",
+      "permalink": "/tags/tags"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Title",
+    "description": "Brief description of content",
+    "tags": [
+      "relevant",
+      "tags"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-1-references",
+  "title": "Module 1 - References",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-1-references.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-references",
+  "permalink": "/module-1-references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-references.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "title": "Module 1 - References",
+    "sidebar_position": 9
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Summary - ROS2 for Physical AI",
+    "permalink": "/module-1-summary"
+  },
+  "next": {
+    "title": "Hardware Requirements for ROS2",
+    "permalink": "/hardware-requirements-ros2"
+  }
+}

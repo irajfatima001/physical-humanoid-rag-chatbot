@@ -1,0 +1,86 @@
+.moduleCard {
+  border-radius: var(--ifm-card-border-radius);
+  box-shadow: var(--ifm-card-shadow);
+  border: 1px solid var(--ifm-color-gray-200);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--ifm-color-gray-0) 0%, #f9fafb 100%);
+}
+
+.moduleCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme='dark'] .moduleCard {
+  background: linear-gradient(135deg, var(--ifm-color-gray-100) 0%, var(--ifm-color-gray-0) 100%);
+  border: 1px solid var(--ifm-color-gray-700);
+}
+
+.moduleCardHeader {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--ifm-color-gray-200);
+  background: linear-gradient(to right, var(--ifm-color-primary-lightest), var(--ifm-color-gray-0));
+}
+
+.moduleCardTitle {
+  font-size: 1rem;
+  font-weight: 400;
+  margin: 0;
+  color: var(--ifm-color-primary);
+}
+
+.moduleCardDescription {
+  margin: 0.5rem;
+  color: var(--ifm-color-gray-600);
+  line-height: 1.5;
+}
+
+
+
+[data-theme='dark'] .moduleCardHeader {
+  border-bottom: 1px solid var(--ifm-color-gray-700);
+  background: linear-gradient(to right, var(--ifm-color-primary-darker), var(--ifm-color-gray-100));
+}
+
+.moduleCardHeader h3 {
+  color: var(--ifm-color-primary);
+}
+
+.moduleCardBody {
+  padding: 1rem;
+}
+
+.moduleCardFooter {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--ifm-color-gray-200);
+  background-color: var(--ifm-color-gray-50);
+}
+
+[data-theme='dark'] .moduleCardFooter {
+  border-top: 1px solid var(--ifm-color-gray-700);
+  background-color: var(--ifm-color-gray-900);
+}
+
+/* Variants */
+.moduleCard--primary {
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.moduleCard--secondary {
+  border-left: 4px solid var(--ifm-color-gray-400);
+}
+
+.moduleCard--success {
+  border-left: 4px solid var(--ifm-color-success);
+}
+
+.moduleCard--warning {
+  border-left: 4px solid var(--ifm-color-warning);
+}
+
+.moduleCard--danger {
+  border-left: 4px solid var(--ifm-color-danger);
+}
+

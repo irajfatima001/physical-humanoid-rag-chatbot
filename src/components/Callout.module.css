@@ -1,0 +1,74 @@
+.callout {
+  border-radius: var(--ifm-global-radius);
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+  position: relative;
+  overflow: hidden;
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+.callout::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 4px;
+  background-color: var(--ifm-color-primary);
+}
+
+.calloutTitle {
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.calloutIcon {
+  margin-right: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.calloutBody {
+  line-height: 1.6;
+}
+
+/* Variants */
+.callout--note {
+  background-color: #eff6ff;
+  border-left-color: #3b82f6;
+}
+
+.callout--tip {
+  background-color: #f0fdf4;
+  border-left-color: #22c55e;
+}
+
+.callout--caution {
+  background-color: #fef3c7;
+  border-left-color: #f59e0b;
+}
+
+.callout--important {
+  background-color: #fde68a;
+  border-left-color: #fbbf24;
+}
+
+[data-theme='dark'] .callout--note {
+  background-color: #1e3a8a;
+}
+
+[data-theme='dark'] .callout--tip {
+  background-color: #14532d;
+}
+
+[data-theme='dark'] .callout--caution {
+  background-color: #92400e;
+}
+
+[data-theme='dark'] .callout--important {
+  background-color: #a16207;
+}

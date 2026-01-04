@@ -1,0 +1,48 @@
+{
+  "id": "physical-ai-overview",
+  "title": "Physical AI Overview",
+  "description": "Introduction to Physical AI concepts and principles",
+  "source": "@site/docs/physical-ai-overview.md",
+  "sourceDirName": ".",
+  "slug": "/physical-ai-overview",
+  "permalink": "/physical-ai-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/physical-ai-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "physical-ai",
+      "permalink": "/tags/physical-ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "embodied-intelligence",
+      "permalink": "/tags/embodied-intelligence"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Physical AI Overview",
+    "description": "Introduction to Physical AI concepts and principles",
+    "tags": [
+      "physical-ai",
+      "robotics",
+      "embodied-intelligence"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Learning Outcomes",
+    "permalink": "/learning-outcomes"
+  },
+  "next": {
+    "title": "Humanoid Robotics Overview",
+    "permalink": "/humanoid-robotics-overview"
+  }
+}

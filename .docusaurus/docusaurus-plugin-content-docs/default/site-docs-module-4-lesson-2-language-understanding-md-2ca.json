@@ -1,0 +1,28 @@
+{
+  "id": "module-4-lesson-2-language-understanding",
+  "title": "Module 4 - Lesson 2 - Language Understanding Integration",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-lesson-2-language-understanding.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-lesson-2-language-understanding",
+  "permalink": "/module-4-lesson-2-language-understanding",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-lesson-2-language-understanding.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 35,
+  "frontMatter": {
+    "title": "Module 4 - Lesson 2 - Language Understanding Integration",
+    "sidebar_position": 35
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Lesson 1 - Introduction to Vision-Language-Action Systems",
+    "permalink": "/module-4-lesson-1-vla-intro"
+  },
+  "next": {
+    "title": "Module 4 - Lesson 3 - Visual Perception Integration",
+    "permalink": "/module-4-lesson-3-visual-perception"
+  }
+}

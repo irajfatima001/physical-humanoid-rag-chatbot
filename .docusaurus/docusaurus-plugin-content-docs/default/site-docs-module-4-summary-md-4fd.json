@@ -1,0 +1,60 @@
+{
+  "id": "module-4-summary",
+  "title": "Module 4 Summary - Vision-Language-Action Integration",
+  "description": "Summary of VLA systems and multimodal robotics",
+  "source": "@site/docs/module-4-summary.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-summary",
+  "permalink": "/module-4-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-summary.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "vision-language-action",
+      "permalink": "/tags/vision-language-action"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "summary",
+      "permalink": "/tags/summary"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Summary - Vision-Language-Action Integration",
+    "description": "Summary of VLA systems and multimodal robotics",
+    "tags": [
+      "vla",
+      "vision-language-action",
+      "multimodal",
+      "summary",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Exercises - Vision-Language-Action Applications",
+    "permalink": "/module-4-exercises"
+  },
+  "next": {
+    "title": "Module 4 - References",
+    "permalink": "/module-4-references"
+  }
+}

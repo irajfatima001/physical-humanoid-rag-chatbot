@@ -1,0 +1,548 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "about",
+              "path": "/about",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "capstone-exercise-autonomous-humanoid",
+              "path": "/capstone-exercise-autonomous-humanoid",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "capstone-lesson-integration",
+              "path": "/capstone-lesson-integration",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "capstone-project",
+              "path": "/capstone-project",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "gazebo-overview",
+              "path": "/gazebo-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "hardware-requirements-isaac",
+              "path": "/hardware-requirements-isaac",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "hardware-requirements-ros2",
+              "path": "/hardware-requirements-ros2",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "hardware-requirements-simulation",
+              "path": "/hardware-requirements-simulation",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "hardware-requirements-vla",
+              "path": "/hardware-requirements-vla",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "humanoid-robotics-overview",
+              "path": "/humanoid-robotics-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "isaac-overview",
+              "path": "/isaac-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "learning-outcomes",
+              "path": "/learning-outcomes",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "lesson-template",
+              "path": "/lesson-template"
+            },
+            {
+              "id": "module-1-chapter-1-basics",
+              "path": "/module-1-chapter-1-basics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-chapter-2-nodes-topics-services",
+              "path": "/module-1-chapter-2-nodes-topics-services",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-chapter-3-urdf-for-humanoids",
+              "path": "/module-1-chapter-3-urdf-for-humanoids",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-chapter-4-ros2-python-integration",
+              "path": "/module-1-chapter-4-ros2-python-integration",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-exercise-1-pub-sub",
+              "path": "/module-1-exercise-1-pub-sub",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-exercise-2-service",
+              "path": "/module-1-exercise-2-service",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-exercises",
+              "path": "/module-1-exercises",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-lesson-1-ros2-intro",
+              "path": "/module-1-lesson-1-ros2-intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-lesson-2-nodes-topics",
+              "path": "/module-1-lesson-2-nodes-topics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-lesson-3-services-actions",
+              "path": "/module-1-lesson-3-services-actions",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-lesson-4-parameters-launch",
+              "path": "/module-1-lesson-4-parameters-launch",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-references",
+              "path": "/module-1-references",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-ros2",
+              "path": "/module-1-ros2",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-1-summary",
+              "path": "/module-1-summary",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-chapter-1-gazebo-physics",
+              "path": "/module-2-chapter-1-gazebo-physics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-chapter-2-environment-building",
+              "path": "/module-2-chapter-2-environment-building",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-chapter-3-sensor-simulation",
+              "path": "/module-2-chapter-3-sensor-simulation",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-chapter-4-unity-high-fidelity",
+              "path": "/module-2-chapter-4-unity-high-fidelity",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-exercise-1-basic-robot-gazebo",
+              "path": "/module-2-exercise-1-basic-robot-gazebo",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-exercise-2-basic-robot-unity",
+              "path": "/module-2-exercise-2-basic-robot-unity",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-exercise-3-sensor-integration",
+              "path": "/module-2-exercise-3-sensor-integration",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-exercises",
+              "path": "/module-2-exercises",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-gazebo-unity",
+              "path": "/module-2-gazebo-unity",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-lesson-1-digital-twins-intro",
+              "path": "/module-2-lesson-1-digital-twins-intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-lesson-2-gazebo-setup",
+              "path": "/module-2-lesson-2-gazebo-setup",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-lesson-3-unity-setup",
+              "path": "/module-2-lesson-3-unity-setup",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-lesson-4-robot-modeling",
+              "path": "/module-2-lesson-4-robot-modeling",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-lesson-5-sensor-simulation",
+              "path": "/module-2-lesson-5-sensor-simulation",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-references",
+              "path": "/module-2-references",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-2-summary",
+              "path": "/module-2-summary",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-chapter-1-isaac-sim",
+              "path": "/module-3-chapter-1-isaac-sim",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-chapter-2-isaac-ros",
+              "path": "/module-3-chapter-2-isaac-ros",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-chapter-3-navigation-nav2",
+              "path": "/module-3-chapter-3-navigation-nav2",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-chapter-4-perception-ai",
+              "path": "/module-3-chapter-4-perception-ai",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-exercise-1-object-detection",
+              "path": "/module-3-exercise-1-object-detection",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-exercise-2-path-planning",
+              "path": "/module-3-exercise-2-path-planning",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-exercise-3-perception-to-action",
+              "path": "/module-3-exercise-3-perception-to-action",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-exercises",
+              "path": "/module-3-exercises",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-lesson-1-isaac-intro",
+              "path": "/module-3-lesson-1-isaac-intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-lesson-2-isaac-ros",
+              "path": "/module-3-lesson-2-isaac-ros",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-lesson-3-perception-algorithms",
+              "path": "/module-3-lesson-3-perception-algorithms",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-lesson-4-planning-navigation",
+              "path": "/module-3-lesson-4-planning-navigation",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-lesson-5-control-systems",
+              "path": "/module-3-lesson-5-control-systems",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-nvidia-isaac",
+              "path": "/module-3-nvidia-isaac",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-references",
+              "path": "/module-3-references",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-3-summary",
+              "path": "/module-3-summary",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-chapter-1-voice-to-action",
+              "path": "/module-4-chapter-1-voice-to-action",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-chapter-2-cognitive-planning-llms",
+              "path": "/module-4-chapter-2-cognitive-planning-llms",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-chapter-3-multimodal-control",
+              "path": "/module-4-chapter-3-multimodal-control",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-chapter-4-humanoid-capstone",
+              "path": "/module-4-chapter-4-humanoid-capstone",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-exercise-1-voice-command",
+              "path": "/module-4-exercise-1-voice-command",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-exercise-2-object-recognition-voice",
+              "path": "/module-4-exercise-2-object-recognition-voice",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-exercise-3-complete-vla-system",
+              "path": "/module-4-exercise-3-complete-vla-system",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-exercises",
+              "path": "/module-4-exercises",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-lesson-1-vla-intro",
+              "path": "/module-4-lesson-1-vla-intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-lesson-2-language-understanding",
+              "path": "/module-4-lesson-2-language-understanding",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-lesson-3-visual-perception",
+              "path": "/module-4-lesson-3-visual-perception",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-lesson-4-action-execution",
+              "path": "/module-4-lesson-4-action-execution",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-lesson-5-multi-modal-integration",
+              "path": "/module-4-lesson-5-multi-modal-integration",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-references",
+              "path": "/module-4-references",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-summary",
+              "path": "/module-4-summary",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "module-4-vla",
+              "path": "/module-4-vla",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "physical-ai-overview",
+              "path": "/physical-ai-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "references",
+              "path": "/references",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "ros2-overview",
+              "path": "/ros2-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "simulation-overview",
+              "path": "/simulation-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "syllabus",
+              "path": "/syllabus",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "textbook-template",
+              "path": "/textbook-template"
+            },
+            {
+              "id": "tutorial-basics/congratulations",
+              "path": "/tutorial-basics/congratulations"
+            },
+            {
+              "id": "tutorial-basics/create-a-blog-post",
+              "path": "/tutorial-basics/create-a-blog-post"
+            },
+            {
+              "id": "tutorial-basics/create-a-document",
+              "path": "/tutorial-basics/create-a-document"
+            },
+            {
+              "id": "tutorial-basics/create-a-page",
+              "path": "/tutorial-basics/create-a-page"
+            },
+            {
+              "id": "tutorial-basics/deploy-your-site",
+              "path": "/tutorial-basics/deploy-your-site"
+            },
+            {
+              "id": "tutorial-basics/markdown-features",
+              "path": "/tutorial-basics/markdown-features"
+            },
+            {
+              "id": "tutorial-extras/manage-docs-versions",
+              "path": "/tutorial-extras/manage-docs-versions"
+            },
+            {
+              "id": "tutorial-extras/translate-your-site",
+              "path": "/tutorial-extras/translate-your-site"
+            },
+            {
+              "id": "unity-overview",
+              "path": "/unity-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "vla-overview",
+              "path": "/vla-overview",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-01-introduction-to-physical-ai",
+              "path": "/week-01-introduction-to-physical-ai",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-02-embodied-intelligence",
+              "path": "/week-02-embodied-intelligence",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-03-ros2-architecture",
+              "path": "/week-03-ros2-architecture",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-04-ros2-packages-python",
+              "path": "/week-04-ros2-packages-python",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-05-ros2-actions-services",
+              "path": "/week-05-ros2-actions-services",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-06-gazebo-setup",
+              "path": "/week-06-gazebo-setup",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-07-unity-visualization",
+              "path": "/week-07-unity-visualization",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-08-nvidia-isaac-intro",
+              "path": "/week-08-nvidia-isaac-intro",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-09-isaac-perception",
+              "path": "/week-09-isaac-perception",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-10-sim2real-transfer",
+              "path": "/week-10-sim2real-transfer",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-11-humanoid-kinematics",
+              "path": "/week-11-humanoid-kinematics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-12-humanoid-interaction",
+              "path": "/week-12-humanoid-interaction",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-13-conversational-robotics",
+              "path": "/week-13-conversational-robotics",
+              "sidebar": "textbookSidebar"
+            },
+            {
+              "id": "week-by-week",
+              "path": "/week-by-week",
+              "sidebar": "textbookSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "textbookSidebar": {
+              "link": {
+                "path": "/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

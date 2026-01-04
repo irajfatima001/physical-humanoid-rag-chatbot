@@ -1,0 +1,54 @@
+{
+  "id": "week-04-ros2-packages-python",
+  "title": "Week 4 - ROS2 Packages and Python Integration",
+  "description": "Creating and managing ROS2 packages with Python",
+  "source": "@site/docs/week-04-ros2-packages-python.md",
+  "sourceDirName": ".",
+  "slug": "/week-04-ros2-packages-python",
+  "permalink": "/week-04-ros2-packages-python",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-04-ros2-packages-python.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "packages",
+      "permalink": "/tags/packages"
+    },
+    {
+      "inline": true,
+      "label": "python",
+      "permalink": "/tags/python"
+    },
+    {
+      "inline": true,
+      "label": "development",
+      "permalink": "/tags/development"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 4 - ROS2 Packages and Python Integration",
+    "description": "Creating and managing ROS2 packages with Python",
+    "tags": [
+      "ros2",
+      "packages",
+      "python",
+      "development"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 3 - ROS2 Architecture",
+    "permalink": "/week-03-ros2-architecture"
+  },
+  "next": {
+    "title": "Week 5 - ROS2 Actions and Services",
+    "permalink": "/week-05-ros2-actions-services"
+  }
+}

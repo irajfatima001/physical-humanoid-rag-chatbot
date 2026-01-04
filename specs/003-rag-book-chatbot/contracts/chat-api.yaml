@@ -1,0 +1,204 @@
+openapi: 3.0.0
+info:
+  title: RAG Book Chatbot API
+  description: API for the RAG Book Chatbot that allows users to ask questions about book content
+  version: 1.0.0
+servers:
+  - url: http://localhost:8000
+    description: Development server
+  - url: https://api.rag-book-chatbot.com
+    description: Production server
+
+paths:
+  /chat:
+    post:
+      summary: Process a user query about book content
+      description: Takes a user query and optional selected text, then returns an appropriate response based on the book content
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Query'
+      responses:
+        '200':
+          description: Successful response to the user's query
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Response'
+        '400':
+          description: Invalid request parameters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      tags:
+        - chat
+
+  /health:
+    get:
+      summary: Health check endpoint
+      description: Returns the health status of the service
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+        '500':
+          description: Service is unhealthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      tags:
+        - health
+
+components:
+  schemas:
+    Query:
+      type: object
+      required:
+        - query_text
+      properties:
+        query_text:
+          type: string
+          description: The user's question about the book content
+          example: "What is the main theme of this book?"
+        selected_text:
+          type: string
+          description: Optional text selected by the user for focused queries
+          example: "The main theme of this book is the struggle between good and evil."
+      example:
+        query_text: "What is the main theme of this book?"
+        selected_text: "The main theme of this book is the struggle between good and evil."
+
+    Response:
+      type: object
+      required:
+        - response_id
+        - answer
+        - refusal_flag
+        - timestamp
+        - query_id
+      properties:
+        response_id:
+          type: string
+          description: Unique identifier for the response
+          example: "resp_123456789"
+        answer:
+          type: string
+          description: The chatbot's answer to the query
+          example: "The main theme of the book is the struggle between good and evil."
+        refusal_flag:
+          type: boolean
+          description: Indicates if the chatbot refused to answer
+          example: false
+        refusal_reason:
+          type: string
+          description: Explanation for refusal if applicable
+          example: "The requested information is not available in the book content."
+        source_chunks:
+          type: array
+          items:
+            $ref: '#/components/schemas/RetrievedContent'
+          description: List of content chunks used to generate the response
+        timestamp:
+          type: string
+          format: date-time
+          description: When the response was generated
+          example: "2026-01-04T10:00:00Z"
+        query_id:
+          type: string
+          description: Reference to the original query
+          example: "query_987654321"
+
+    RetrievedContent:
+      type: object
+      required:
+        - content_id
+        - text
+        - source_document
+        - similarity_score
+      properties:
+        content_id:
+          type: string
+          description: Unique identifier for the content chunk
+          example: "chunk_123"
+        text:
+          type: string
+          description: The actual content text
+          example: "The main theme of this book is the struggle between good and evil."
+        source_document:
+          type: string
+          description: Reference to the original document/chapter
+          example: "chapter_3.txt"
+        page_number:
+          type: integer
+          description: Page number if applicable
+          example: 45
+        similarity_score:
+          type: number
+          format: float
+          description: Score representing similarity to the query
+          minimum: 0
+          maximum: 1
+          example: 0.85
+        metadata:
+          type: object
+          description: Additional metadata about the content chunk
+          example: {"author": "John Doe", "section": "Introduction"}
+
+    ErrorResponse:
+      type: object
+      required:
+        - error_code
+        - message
+      properties:
+        error_code:
+          type: string
+          description: Error code
+          example: "INVALID_QUERY"
+        message:
+          type: string
+          description: Error message
+          example: "Query text is required and cannot be empty"
+        details:
+          type: object
+          description: Additional error details
+          example: {"field": "query_text", "reason": "cannot be empty"}
+
+    HealthResponse:
+      type: object
+      required:
+        - status
+        - timestamp
+      properties:
+        status:
+          type: string
+          description: Health status of the service
+          enum: [healthy, unhealthy]
+          example: "healthy"
+        timestamp:
+          type: string
+          format: date-time
+          description: When the health check was performed
+          example: "2026-01-04T10:00:00Z"
+        details:
+          type: object
+          description: Additional health details
+          example: {"database": "connected", "vector_store": "available"}
+
+tags:
+  - name: chat
+    description: Chat functionality for book content queries
+  - name: health
+    description: Health check endpoints

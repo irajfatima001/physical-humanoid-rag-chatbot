@@ -1,0 +1,60 @@
+{
+  "id": "week-11-humanoid-kinematics",
+  "title": "Week 11 - Humanoid Kinematics",
+  "description": "Understanding kinematics for humanoid robot systems",
+  "source": "@site/docs/week-11-humanoid-kinematics.md",
+  "sourceDirName": ".",
+  "slug": "/week-11-humanoid-kinematics",
+  "permalink": "/week-11-humanoid-kinematics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-11-humanoid-kinematics.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "kinematics",
+      "permalink": "/tags/kinematics"
+    },
+    {
+      "inline": true,
+      "label": "forward-kinematics",
+      "permalink": "/tags/forward-kinematics"
+    },
+    {
+      "inline": true,
+      "label": "inverse-kinematics",
+      "permalink": "/tags/inverse-kinematics"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 11 - Humanoid Kinematics",
+    "description": "Understanding kinematics for humanoid robot systems",
+    "tags": [
+      "humanoid",
+      "kinematics",
+      "forward-kinematics",
+      "inverse-kinematics",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 10 - Sim-to-Real Transfer Techniques",
+    "permalink": "/week-10-sim2real-transfer"
+  },
+  "next": {
+    "title": "Week 12 - Humanoid Interaction and Control Systems",
+    "permalink": "/week-12-humanoid-interaction"
+  }
+}

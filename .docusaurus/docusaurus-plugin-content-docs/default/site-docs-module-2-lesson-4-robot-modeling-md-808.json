@@ -1,0 +1,28 @@
+{
+  "id": "module-2-lesson-4-robot-modeling",
+  "title": "Module 2 - Lesson 4 - Robot Modeling in Simulation",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-lesson-4-robot-modeling.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-lesson-4-robot-modeling",
+  "permalink": "/module-2-lesson-4-robot-modeling",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-lesson-4-robot-modeling.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "title": "Module 2 - Lesson 4 - Robot Modeling in Simulation",
+    "sidebar_position": 15
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Lesson 3 - Unity Environment Setup",
+    "permalink": "/module-2-lesson-3-unity-setup"
+  },
+  "next": {
+    "title": "Module 2 - Lesson 5 - Sensor Simulation",
+    "permalink": "/module-2-lesson-5-sensor-simulation"
+  }
+}

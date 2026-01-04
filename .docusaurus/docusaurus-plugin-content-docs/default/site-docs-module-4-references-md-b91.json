@@ -1,0 +1,28 @@
+{
+  "id": "module-4-references",
+  "title": "Module 4 - References",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-references.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-references",
+  "permalink": "/module-4-references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-references.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 42,
+  "frontMatter": {
+    "title": "Module 4 - References",
+    "sidebar_position": 42
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Summary - Vision-Language-Action Integration",
+    "permalink": "/module-4-summary"
+  },
+  "next": {
+    "title": "Hardware Requirements for VLA Systems",
+    "permalink": "/hardware-requirements-vla"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-4-lesson-3-visual-perception",
+  "title": "Module 4 - Lesson 3 - Visual Perception Integration",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-lesson-3-visual-perception.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-lesson-3-visual-perception",
+  "permalink": "/module-4-lesson-3-visual-perception",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-lesson-3-visual-perception.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 36,
+  "frontMatter": {
+    "title": "Module 4 - Lesson 3 - Visual Perception Integration",
+    "sidebar_position": 36
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Lesson 2 - Language Understanding Integration",
+    "permalink": "/module-4-lesson-2-language-understanding"
+  },
+  "next": {
+    "title": "Module 4 - Lesson 4 - Action Execution Systems",
+    "permalink": "/module-4-lesson-4-action-execution"
+  }
+}

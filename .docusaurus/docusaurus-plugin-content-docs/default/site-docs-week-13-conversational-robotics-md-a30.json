@@ -1,0 +1,60 @@
+{
+  "id": "week-13-conversational-robotics",
+  "title": "Week 13 - Conversational Robotics and VLA Integration",
+  "description": "Developing conversational robots with Vision-Language-Action integration",
+  "source": "@site/docs/week-13-conversational-robotics.md",
+  "sourceDirName": ".",
+  "slug": "/week-13-conversational-robotics",
+  "permalink": "/week-13-conversational-robotics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-13-conversational-robotics.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "conversational-robotics",
+      "permalink": "/tags/conversational-robotics"
+    },
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "vision-language-action",
+      "permalink": "/tags/vision-language-action"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "interaction",
+      "permalink": "/tags/interaction"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 13 - Conversational Robotics and VLA Integration",
+    "description": "Developing conversational robots with Vision-Language-Action integration",
+    "tags": [
+      "conversational-robotics",
+      "vla",
+      "vision-language-action",
+      "multimodal",
+      "interaction"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 12 - Humanoid Interaction and Control Systems",
+    "permalink": "/week-12-humanoid-interaction"
+  },
+  "next": {
+    "title": "Module 1 - Robotic Nervous System (ROS2)",
+    "permalink": "/module-1-ros2"
+  }
+}

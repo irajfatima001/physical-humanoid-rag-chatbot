@@ -1,0 +1,60 @@
+{
+  "id": "week-07-unity-visualization",
+  "title": "Week 7 - Unity Visualization and Simulation",
+  "description": "Using Unity for high-fidelity robotics simulation and visualization",
+  "source": "@site/docs/week-07-unity-visualization.md",
+  "sourceDirName": ".",
+  "slug": "/week-07-unity-visualization",
+  "permalink": "/week-07-unity-visualization",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-07-unity-visualization.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "visualization",
+      "permalink": "/tags/visualization"
+    },
+    {
+      "inline": true,
+      "label": "3d",
+      "permalink": "/tags/3-d"
+    },
+    {
+      "inline": true,
+      "label": "xr",
+      "permalink": "/tags/xr"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 7 - Unity Visualization and Simulation",
+    "description": "Using Unity for high-fidelity robotics simulation and visualization",
+    "tags": [
+      "unity",
+      "simulation",
+      "visualization",
+      "3d",
+      "xr"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 6 - Gazebo Setup and Basic Simulation",
+    "permalink": "/week-06-gazebo-setup"
+  },
+  "next": {
+    "title": "Week 8 - NVIDIA Isaac Introduction",
+    "permalink": "/week-08-nvidia-isaac-intro"
+  }
+}

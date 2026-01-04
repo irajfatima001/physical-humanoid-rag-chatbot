@@ -1,0 +1,60 @@
+{
+  "id": "module-2-chapter-1-gazebo-physics",
+  "title": "Module 2 Chapter 1 - Gazebo Physics and Simulation",
+  "description": "Advanced Gazebo physics simulation for robotics",
+  "source": "@site/docs/module-2-chapter-1-gazebo-physics.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-chapter-1-gazebo-physics",
+  "permalink": "/module-2-chapter-1-gazebo-physics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-chapter-1-gazebo-physics.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "physics",
+      "permalink": "/tags/physics"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "dynamics",
+      "permalink": "/tags/dynamics"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 2 Chapter 1 - Gazebo Physics and Simulation",
+    "description": "Advanced Gazebo physics simulation for robotics",
+    "tags": [
+      "gazebo",
+      "physics",
+      "simulation",
+      "dynamics",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Digital Twin (Gazebo & Unity)",
+    "permalink": "/module-2-gazebo-unity"
+  },
+  "next": {
+    "title": "Module 2 Chapter 2 - Environment Building and Modeling",
+    "permalink": "/module-2-chapter-2-environment-building"
+  }
+}

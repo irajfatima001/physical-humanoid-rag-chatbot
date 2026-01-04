@@ -1,0 +1,60 @@
+{
+  "id": "module-4-vla",
+  "title": "Module 4 - Vision-Language-Action (VLA)",
+  "description": "Integrating vision, language, and action for Physical AI systems",
+  "source": "@site/docs/module-4-vla.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-vla",
+  "permalink": "/module-4-vla",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-vla.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "vision-language-action",
+      "permalink": "/tags/vision-language-action"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 - Vision-Language-Action (VLA)",
+    "description": "Integrating vision, language, and action for Physical AI systems",
+    "tags": [
+      "vla",
+      "vision-language-action",
+      "multimodal",
+      "ai",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Hardware Requirements for Isaac",
+    "permalink": "/hardware-requirements-isaac"
+  },
+  "next": {
+    "title": "Module 4 Chapter 1 - Voice-to-Action Systems",
+    "permalink": "/module-4-chapter-1-voice-to-action"
+  }
+}

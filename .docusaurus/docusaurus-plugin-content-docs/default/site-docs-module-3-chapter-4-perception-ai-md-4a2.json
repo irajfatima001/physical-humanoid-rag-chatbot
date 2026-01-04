@@ -1,0 +1,60 @@
+{
+  "id": "module-3-chapter-4-perception-ai",
+  "title": "Module 3 Chapter 4 - Perception and AI Algorithms",
+  "description": "Advanced perception and AI algorithms in Isaac",
+  "source": "@site/docs/module-3-chapter-4-perception-ai.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-chapter-4-perception-ai",
+  "permalink": "/module-3-chapter-4-perception-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-chapter-4-perception-ai.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "computer-vision",
+      "permalink": "/tags/computer-vision"
+    },
+    {
+      "inline": true,
+      "label": "machine-learning",
+      "permalink": "/tags/machine-learning"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 Chapter 4 - Perception and AI Algorithms",
+    "description": "Advanced perception and AI algorithms in Isaac",
+    "tags": [
+      "perception",
+      "ai",
+      "computer-vision",
+      "machine-learning",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Chapter 3 - Navigation and Nav2",
+    "permalink": "/module-3-chapter-3-navigation-nav2"
+  },
+  "next": {
+    "title": "Module 3 - Lesson 1 - Introduction to NVIDIA Isaac",
+    "permalink": "/module-3-lesson-1-isaac-intro"
+  }
+}

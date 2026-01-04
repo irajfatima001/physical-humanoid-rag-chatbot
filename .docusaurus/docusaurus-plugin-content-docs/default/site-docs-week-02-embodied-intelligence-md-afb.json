@@ -1,0 +1,54 @@
+{
+  "id": "week-02-embodied-intelligence",
+  "title": "Week 2 - Embodied Intelligence",
+  "description": "Understanding embodied cognition and sensorimotor integration",
+  "source": "@site/docs/week-02-embodied-intelligence.md",
+  "sourceDirName": ".",
+  "slug": "/week-02-embodied-intelligence",
+  "permalink": "/week-02-embodied-intelligence",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-02-embodied-intelligence.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "embodied-intelligence",
+      "permalink": "/tags/embodied-intelligence"
+    },
+    {
+      "inline": true,
+      "label": "cognition",
+      "permalink": "/tags/cognition"
+    },
+    {
+      "inline": true,
+      "label": "sensors",
+      "permalink": "/tags/sensors"
+    },
+    {
+      "inline": true,
+      "label": "actuators",
+      "permalink": "/tags/actuators"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 2 - Embodied Intelligence",
+    "description": "Understanding embodied cognition and sensorimotor integration",
+    "tags": [
+      "embodied-intelligence",
+      "cognition",
+      "sensors",
+      "actuators"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 1 - Introduction to Physical AI",
+    "permalink": "/week-01-introduction-to-physical-ai"
+  },
+  "next": {
+    "title": "Week 3 - ROS2 Architecture",
+    "permalink": "/week-03-ros2-architecture"
+  }
+}

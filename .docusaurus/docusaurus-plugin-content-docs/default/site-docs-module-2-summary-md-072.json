@@ -1,0 +1,60 @@
+{
+  "id": "module-2-summary",
+  "title": "Module 2 Summary - Simulation for Physical AI",
+  "description": "Summary of simulation tools and techniques for Physical AI",
+  "source": "@site/docs/module-2-summary.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-summary",
+  "permalink": "/module-2-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-summary.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "summary",
+      "permalink": "/tags/summary"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 2 Summary - Simulation for Physical AI",
+    "description": "Summary of simulation tools and techniques for Physical AI",
+    "tags": [
+      "simulation",
+      "gazebo",
+      "unity",
+      "summary",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 Exercises - Simulation Practical Applications",
+    "permalink": "/module-2-exercises"
+  },
+  "next": {
+    "title": "Module 2 - References",
+    "permalink": "/module-2-references"
+  }
+}

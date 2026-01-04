@@ -1,0 +1,66 @@
+{
+  "id": "module-4-chapter-1-voice-to-action",
+  "title": "Module 4 Chapter 1 - Voice-to-Action Systems",
+  "description": "Implementing speech recognition and action execution in robotics",
+  "source": "@site/docs/module-4-chapter-1-voice-to-action.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-chapter-1-voice-to-action",
+  "permalink": "/module-4-chapter-1-voice-to-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-chapter-1-voice-to-action.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "voice",
+      "permalink": "/tags/voice"
+    },
+    {
+      "inline": true,
+      "label": "speech",
+      "permalink": "/tags/speech"
+    },
+    {
+      "inline": true,
+      "label": "nlp",
+      "permalink": "/tags/nlp"
+    },
+    {
+      "inline": true,
+      "label": "action",
+      "permalink": "/tags/action"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Chapter 1 - Voice-to-Action Systems",
+    "description": "Implementing speech recognition and action execution in robotics",
+    "tags": [
+      "voice",
+      "speech",
+      "nlp",
+      "action",
+      "robotics",
+      "vla"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Vision-Language-Action (VLA)",
+    "permalink": "/module-4-vla"
+  },
+  "next": {
+    "title": "Module 4 Chapter 2 - Cognitive Planning and LLMs",
+    "permalink": "/module-4-chapter-2-cognitive-planning-llms"
+  }
+}

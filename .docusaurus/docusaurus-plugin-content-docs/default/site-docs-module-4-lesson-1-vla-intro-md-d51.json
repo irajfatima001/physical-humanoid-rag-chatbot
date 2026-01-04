@@ -1,0 +1,28 @@
+{
+  "id": "module-4-lesson-1-vla-intro",
+  "title": "Module 4 - Lesson 1 - Introduction to Vision-Language-Action Systems",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-lesson-1-vla-intro.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-lesson-1-vla-intro",
+  "permalink": "/module-4-lesson-1-vla-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-lesson-1-vla-intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 34,
+  "frontMatter": {
+    "title": "Module 4 - Lesson 1 - Introduction to Vision-Language-Action Systems",
+    "sidebar_position": 34
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Chapter 4 - Humanoid Capstone Integration",
+    "permalink": "/module-4-chapter-4-humanoid-capstone"
+  },
+  "next": {
+    "title": "Module 4 - Lesson 2 - Language Understanding Integration",
+    "permalink": "/module-4-lesson-2-language-understanding"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "week-12-humanoid-interaction",
+  "title": "Week 12 - Humanoid Interaction and Control Systems",
+  "description": "Implementing control systems for humanoid robot interaction",
+  "source": "@site/docs/week-12-humanoid-interaction.md",
+  "sourceDirName": ".",
+  "slug": "/week-12-humanoid-interaction",
+  "permalink": "/week-12-humanoid-interaction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-12-humanoid-interaction.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "interaction",
+      "permalink": "/tags/interaction"
+    },
+    {
+      "inline": true,
+      "label": "control",
+      "permalink": "/tags/control"
+    },
+    {
+      "inline": true,
+      "label": "hri",
+      "permalink": "/tags/hri"
+    },
+    {
+      "inline": true,
+      "label": "safety",
+      "permalink": "/tags/safety"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 12 - Humanoid Interaction and Control Systems",
+    "description": "Implementing control systems for humanoid robot interaction",
+    "tags": [
+      "humanoid",
+      "interaction",
+      "control",
+      "hri",
+      "safety"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 11 - Humanoid Kinematics",
+    "permalink": "/week-11-humanoid-kinematics"
+  },
+  "next": {
+    "title": "Week 13 - Conversational Robotics and VLA Integration",
+    "permalink": "/week-13-conversational-robotics"
+  }
+}

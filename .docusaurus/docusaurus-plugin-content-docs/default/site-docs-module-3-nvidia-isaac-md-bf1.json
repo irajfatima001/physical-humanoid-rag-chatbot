@@ -1,0 +1,60 @@
+{
+  "id": "module-3-nvidia-isaac",
+  "title": "Module 3 - NVIDIA Isaac AI-Robot Brain",
+  "description": "NVIDIA Isaac platform for AI-powered robotics applications",
+  "source": "@site/docs/module-3-nvidia-isaac.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-nvidia-isaac",
+  "permalink": "/module-3-nvidia-isaac",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-nvidia-isaac.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "navigation",
+      "permalink": "/tags/navigation"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 - NVIDIA Isaac AI-Robot Brain",
+    "description": "NVIDIA Isaac platform for AI-powered robotics applications",
+    "tags": [
+      "isaac",
+      "ai",
+      "robotics",
+      "perception",
+      "navigation"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Hardware Requirements for Simulation",
+    "permalink": "/hardware-requirements-simulation"
+  },
+  "next": {
+    "title": "Module 3 Chapter 1 - Isaac Sim Fundamentals",
+    "permalink": "/module-3-chapter-1-isaac-sim"
+  }
+}

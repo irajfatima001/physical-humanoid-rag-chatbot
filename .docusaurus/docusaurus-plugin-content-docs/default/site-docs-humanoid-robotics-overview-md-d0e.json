@@ -1,0 +1,54 @@
+{
+  "id": "humanoid-robotics-overview",
+  "title": "Humanoid Robotics Overview",
+  "description": "Introduction to humanoid robotics concepts and applications",
+  "source": "@site/docs/humanoid-robotics-overview.md",
+  "sourceDirName": ".",
+  "slug": "/humanoid-robotics-overview",
+  "permalink": "/humanoid-robotics-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/humanoid-robotics-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "bipedal",
+      "permalink": "/tags/bipedal"
+    },
+    {
+      "inline": true,
+      "label": "locomotion",
+      "permalink": "/tags/locomotion"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Humanoid Robotics Overview",
+    "description": "Introduction to humanoid robotics concepts and applications",
+    "tags": [
+      "humanoid",
+      "robotics",
+      "bipedal",
+      "locomotion"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Physical AI Overview",
+    "permalink": "/physical-ai-overview"
+  },
+  "next": {
+    "title": "Simulation Overview",
+    "permalink": "/simulation-overview"
+  }
+}

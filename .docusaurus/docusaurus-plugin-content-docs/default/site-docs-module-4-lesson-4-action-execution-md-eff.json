@@ -1,0 +1,28 @@
+{
+  "id": "module-4-lesson-4-action-execution",
+  "title": "Module 4 - Lesson 4 - Action Execution Systems",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-lesson-4-action-execution.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-lesson-4-action-execution",
+  "permalink": "/module-4-lesson-4-action-execution",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-lesson-4-action-execution.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 37,
+  "frontMatter": {
+    "title": "Module 4 - Lesson 4 - Action Execution Systems",
+    "sidebar_position": 37
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Lesson 3 - Visual Perception Integration",
+    "permalink": "/module-4-lesson-3-visual-perception"
+  },
+  "next": {
+    "title": "Module 4 - Lesson 5 - Multi-Modal Integration",
+    "permalink": "/module-4-lesson-5-multi-modal-integration"
+  }
+}

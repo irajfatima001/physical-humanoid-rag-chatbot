@@ -1,0 +1,54 @@
+{
+  "id": "unity-overview",
+  "title": "Unity Overview",
+  "description": "Introduction to Unity for high-fidelity robotics simulation",
+  "source": "@site/docs/unity-overview.md",
+  "sourceDirName": ".",
+  "slug": "/unity-overview",
+  "permalink": "/unity-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/unity-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "visualization",
+      "permalink": "/tags/visualization"
+    },
+    {
+      "inline": true,
+      "label": "3d",
+      "permalink": "/tags/3-d"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Unity Overview",
+    "description": "Introduction to Unity for high-fidelity robotics simulation",
+    "tags": [
+      "unity",
+      "simulation",
+      "visualization",
+      "3d"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Gazebo Overview",
+    "permalink": "/gazebo-overview"
+  },
+  "next": {
+    "title": "NVIDIA Isaac Overview",
+    "permalink": "/isaac-overview"
+  }
+}

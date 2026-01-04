@@ -1,0 +1,60 @@
+{
+  "id": "hardware-requirements-ros2",
+  "title": "Hardware Requirements for ROS2",
+  "description": "Hardware requirements for ROS2-based Physical AI systems",
+  "source": "@site/docs/hardware-requirements-ros2.md",
+  "sourceDirName": ".",
+  "slug": "/hardware-requirements-ros2",
+  "permalink": "/hardware-requirements-ros2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/hardware-requirements-ros2.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "hardware",
+      "permalink": "/tags/hardware"
+    },
+    {
+      "inline": true,
+      "label": "requirements",
+      "permalink": "/tags/requirements"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "middleware",
+      "permalink": "/tags/middleware"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Hardware Requirements for ROS2",
+    "description": "Hardware requirements for ROS2-based Physical AI systems",
+    "tags": [
+      "ros2",
+      "hardware",
+      "requirements",
+      "robotics",
+      "middleware"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 - References",
+    "permalink": "/module-1-references"
+  },
+  "next": {
+    "title": "Module 2 - Digital Twin (Gazebo & Unity)",
+    "permalink": "/module-2-gazebo-unity"
+  }
+}

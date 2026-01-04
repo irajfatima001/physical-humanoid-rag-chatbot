@@ -1,0 +1,48 @@
+{
+  "id": "week-01-introduction-to-physical-ai",
+  "title": "Week 1 - Introduction to Physical AI",
+  "description": "Introduction to the concepts and principles of Physical AI",
+  "source": "@site/docs/week-01-introduction-to-physical-ai.md",
+  "sourceDirName": ".",
+  "slug": "/week-01-introduction-to-physical-ai",
+  "permalink": "/week-01-introduction-to-physical-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-01-introduction-to-physical-ai.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "physical-ai",
+      "permalink": "/tags/physical-ai"
+    },
+    {
+      "inline": true,
+      "label": "introduction",
+      "permalink": "/tags/introduction"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 1 - Introduction to Physical AI",
+    "description": "Introduction to the concepts and principles of Physical AI",
+    "tags": [
+      "physical-ai",
+      "introduction",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week-by-Week Curriculum",
+    "permalink": "/week-by-week"
+  },
+  "next": {
+    "title": "Week 2 - Embodied Intelligence",
+    "permalink": "/week-02-embodied-intelligence"
+  }
+}

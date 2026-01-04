@@ -1,0 +1,60 @@
+{
+  "id": "module-4-chapter-3-multimodal-control",
+  "title": "Module 4 Chapter 3 - Multimodal Control Systems",
+  "description": "Integrating multiple sensing and control modalities for robotics",
+  "source": "@site/docs/module-4-chapter-3-multimodal-control.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-chapter-3-multimodal-control",
+  "permalink": "/module-4-chapter-3-multimodal-control",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-chapter-3-multimodal-control.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "control",
+      "permalink": "/tags/control"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Chapter 3 - Multimodal Control Systems",
+    "description": "Integrating multiple sensing and control modalities for robotics",
+    "tags": [
+      "multimodal",
+      "control",
+      "perception",
+      "integration",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Chapter 2 - Cognitive Planning and LLMs",
+    "permalink": "/module-4-chapter-2-cognitive-planning-llms"
+  },
+  "next": {
+    "title": "Module 4 Chapter 4 - Humanoid Capstone Integration",
+    "permalink": "/module-4-chapter-4-humanoid-capstone"
+  }
+}

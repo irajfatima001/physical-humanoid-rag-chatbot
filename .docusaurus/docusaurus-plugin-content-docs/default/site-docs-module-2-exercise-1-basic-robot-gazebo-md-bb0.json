@@ -1,0 +1,28 @@
+{
+  "id": "module-2-exercise-1-basic-robot-gazebo",
+  "title": "Module 2 - Exercise 1 - Basic Robot in Gazebo",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-exercise-1-basic-robot-gazebo.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-exercise-1-basic-robot-gazebo",
+  "permalink": "/module-2-exercise-1-basic-robot-gazebo",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-exercise-1-basic-robot-gazebo.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 17,
+  "frontMatter": {
+    "title": "Module 2 - Exercise 1 - Basic Robot in Gazebo",
+    "sidebar_position": 17
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Lesson 5 - Sensor Simulation",
+    "permalink": "/module-2-lesson-5-sensor-simulation"
+  },
+  "next": {
+    "title": "Module 2 - Exercise 2 - Basic Robot in Unity",
+    "permalink": "/module-2-exercise-2-basic-robot-unity"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "simulation-overview",
+  "title": "Simulation Overview",
+  "description": "Introduction to simulation tools for Physical AI and robotics",
+  "source": "@site/docs/simulation-overview.md",
+  "sourceDirName": ".",
+  "slug": "/simulation-overview",
+  "permalink": "/simulation-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/simulation-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "digital-twin",
+      "permalink": "/tags/digital-twin"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Simulation Overview",
+    "description": "Introduction to simulation tools for Physical AI and robotics",
+    "tags": [
+      "simulation",
+      "gazebo",
+      "unity",
+      "digital-twin"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Humanoid Robotics Overview",
+    "permalink": "/humanoid-robotics-overview"
+  },
+  "next": {
+    "title": "ROS2 Overview",
+    "permalink": "/ros2-overview"
+  }
+}

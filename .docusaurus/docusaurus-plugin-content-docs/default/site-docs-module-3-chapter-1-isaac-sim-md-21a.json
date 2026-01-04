@@ -1,0 +1,60 @@
+{
+  "id": "module-3-chapter-1-isaac-sim",
+  "title": "Module 3 Chapter 1 - Isaac Sim Fundamentals",
+  "description": "Introduction to NVIDIA Isaac Sim for AI-robotics simulation",
+  "source": "@site/docs/module-3-chapter-1-isaac-sim.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-chapter-1-isaac-sim",
+  "permalink": "/module-3-chapter-1-isaac-sim",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-chapter-1-isaac-sim.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "omniverse",
+      "permalink": "/tags/omniverse"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 Chapter 1 - Isaac Sim Fundamentals",
+    "description": "Introduction to NVIDIA Isaac Sim for AI-robotics simulation",
+    "tags": [
+      "isaac",
+      "simulation",
+      "ai",
+      "robotics",
+      "omniverse"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - NVIDIA Isaac AI-Robot Brain",
+    "permalink": "/module-3-nvidia-isaac"
+  },
+  "next": {
+    "title": "Module 3 Chapter 2 - Isaac ROS Integration",
+    "permalink": "/module-3-chapter-2-isaac-ros"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "week-10-sim2real-transfer",
+  "title": "Week 10 - Sim-to-Real Transfer Techniques",
+  "description": "Methods for transferring robot behaviors from simulation to reality",
+  "source": "@site/docs/week-10-sim2real-transfer.md",
+  "sourceDirName": ".",
+  "slug": "/week-10-sim2real-transfer",
+  "permalink": "/week-10-sim2real-transfer",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-10-sim2real-transfer.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "real-world",
+      "permalink": "/tags/real-world"
+    },
+    {
+      "inline": true,
+      "label": "transfer-learning",
+      "permalink": "/tags/transfer-learning"
+    },
+    {
+      "inline": true,
+      "label": "domain-randomization",
+      "permalink": "/tags/domain-randomization"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 10 - Sim-to-Real Transfer Techniques",
+    "description": "Methods for transferring robot behaviors from simulation to reality",
+    "tags": [
+      "simulation",
+      "real-world",
+      "transfer-learning",
+      "domain-randomization",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 9 - Isaac Perception Systems",
+    "permalink": "/week-09-isaac-perception"
+  },
+  "next": {
+    "title": "Week 11 - Humanoid Kinematics",
+    "permalink": "/week-11-humanoid-kinematics"
+  }
+}

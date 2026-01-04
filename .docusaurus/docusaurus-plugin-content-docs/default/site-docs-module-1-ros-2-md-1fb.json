@@ -1,0 +1,54 @@
+{
+  "id": "module-1-ros2",
+  "title": "Module 1 - Robotic Nervous System (ROS2)",
+  "description": "Introduction to Robot Operating System 2 for Physical AI applications",
+  "source": "@site/docs/module-1-ros2.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-ros2",
+  "permalink": "/module-1-ros2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-ros2.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    },
+    {
+      "inline": true,
+      "label": "middleware",
+      "permalink": "/tags/middleware"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 - Robotic Nervous System (ROS2)",
+    "description": "Introduction to Robot Operating System 2 for Physical AI applications",
+    "tags": [
+      "ros2",
+      "robotics",
+      "communication",
+      "middleware"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 13 - Conversational Robotics and VLA Integration",
+    "permalink": "/week-13-conversational-robotics"
+  },
+  "next": {
+    "title": "Module 1 Chapter 1 - ROS2 Basics",
+    "permalink": "/module-1-chapter-1-basics"
+  }
+}

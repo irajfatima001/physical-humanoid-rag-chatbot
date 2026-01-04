@@ -1,0 +1,60 @@
+{
+  "id": "hardware-requirements-isaac",
+  "title": "Hardware Requirements for Isaac",
+  "description": "Hardware requirements for NVIDIA Isaac AI-robotics platform",
+  "source": "@site/docs/hardware-requirements-isaac.md",
+  "sourceDirName": ".",
+  "slug": "/hardware-requirements-isaac",
+  "permalink": "/hardware-requirements-isaac",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/hardware-requirements-isaac.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "hardware",
+      "permalink": "/tags/hardware"
+    },
+    {
+      "inline": true,
+      "label": "requirements",
+      "permalink": "/tags/requirements"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Hardware Requirements for Isaac",
+    "description": "Hardware requirements for NVIDIA Isaac AI-robotics platform",
+    "tags": [
+      "isaac",
+      "hardware",
+      "requirements",
+      "ai",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - References",
+    "permalink": "/module-3-references"
+  },
+  "next": {
+    "title": "Module 4 - Vision-Language-Action (VLA)",
+    "permalink": "/module-4-vla"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "week-by-week",
+  "title": "Week-by-Week Curriculum",
+  "description": "Overview of the 13-week Physical AI & Humanoid Robotics curriculum",
+  "source": "@site/docs/week-by-week.md",
+  "sourceDirName": ".",
+  "slug": "/week-by-week",
+  "permalink": "/week-by-week",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-by-week.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "curriculum",
+      "permalink": "/tags/curriculum"
+    },
+    {
+      "inline": true,
+      "label": "schedule",
+      "permalink": "/tags/schedule"
+    },
+    {
+      "inline": true,
+      "label": "weekly-plan",
+      "permalink": "/tags/weekly-plan"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week-by-Week Curriculum",
+    "description": "Overview of the 13-week Physical AI & Humanoid Robotics curriculum",
+    "tags": [
+      "curriculum",
+      "schedule",
+      "weekly-plan"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "References",
+    "permalink": "/references"
+  },
+  "next": {
+    "title": "Week 1 - Introduction to Physical AI",
+    "permalink": "/week-01-introduction-to-physical-ai"
+  }
+}

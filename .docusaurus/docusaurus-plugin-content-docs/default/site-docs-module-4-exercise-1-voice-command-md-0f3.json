@@ -1,0 +1,28 @@
+{
+  "id": "module-4-exercise-1-voice-command",
+  "title": "Module 4 - Exercise 1 - Basic Voice Command Processing",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-exercise-1-voice-command.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-exercise-1-voice-command",
+  "permalink": "/module-4-exercise-1-voice-command",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-exercise-1-voice-command.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 39,
+  "frontMatter": {
+    "title": "Module 4 - Exercise 1 - Basic Voice Command Processing",
+    "sidebar_position": 39
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Lesson 5 - Multi-Modal Integration",
+    "permalink": "/module-4-lesson-5-multi-modal-integration"
+  },
+  "next": {
+    "title": "Module 4 - Exercise 2 - Object Recognition with Voice Command",
+    "permalink": "/module-4-exercise-2-object-recognition-voice"
+  }
+}

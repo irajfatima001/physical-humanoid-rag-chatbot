@@ -1,0 +1,48 @@
+{
+  "id": "learning-outcomes",
+  "title": "Learning Outcomes",
+  "description": "Learning outcomes for the Physical AI & Humanoid Robotics course",
+  "source": "@site/docs/learning-outcomes.md",
+  "sourceDirName": ".",
+  "slug": "/learning-outcomes",
+  "permalink": "/learning-outcomes",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/learning-outcomes.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "learning-outcomes",
+      "permalink": "/tags/learning-outcomes"
+    },
+    {
+      "inline": true,
+      "label": "objectives",
+      "permalink": "/tags/objectives"
+    },
+    {
+      "inline": true,
+      "label": "curriculum",
+      "permalink": "/tags/curriculum"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Learning Outcomes",
+    "description": "Learning outcomes for the Physical AI & Humanoid Robotics course",
+    "tags": [
+      "learning-outcomes",
+      "objectives",
+      "curriculum"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Syllabus",
+    "permalink": "/syllabus"
+  },
+  "next": {
+    "title": "Physical AI Overview",
+    "permalink": "/physical-ai-overview"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "week-05-ros2-actions-services",
+  "title": "Week 5 - ROS2 Actions and Services",
+  "description": "Implementing advanced ROS2 communication patterns",
+  "source": "@site/docs/week-05-ros2-actions-services.md",
+  "sourceDirName": ".",
+  "slug": "/week-05-ros2-actions-services",
+  "permalink": "/week-05-ros2-actions-services",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-05-ros2-actions-services.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "actions",
+      "permalink": "/tags/actions"
+    },
+    {
+      "inline": true,
+      "label": "services",
+      "permalink": "/tags/services"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 5 - ROS2 Actions and Services",
+    "description": "Implementing advanced ROS2 communication patterns",
+    "tags": [
+      "ros2",
+      "actions",
+      "services",
+      "communication"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 4 - ROS2 Packages and Python Integration",
+    "permalink": "/week-04-ros2-packages-python"
+  },
+  "next": {
+    "title": "Week 6 - Gazebo Setup and Basic Simulation",
+    "permalink": "/week-06-gazebo-setup"
+  }
+}

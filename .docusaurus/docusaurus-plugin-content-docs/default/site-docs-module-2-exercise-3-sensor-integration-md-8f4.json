@@ -1,0 +1,28 @@
+{
+  "id": "module-2-exercise-3-sensor-integration",
+  "title": "Module 2 - Exercise 3 - Sensor Integration in Simulation",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-exercise-3-sensor-integration.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-exercise-3-sensor-integration",
+  "permalink": "/module-2-exercise-3-sensor-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-exercise-3-sensor-integration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 19,
+  "frontMatter": {
+    "title": "Module 2 - Exercise 3 - Sensor Integration in Simulation",
+    "sidebar_position": 19
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Exercise 2 - Basic Robot in Unity",
+    "permalink": "/module-2-exercise-2-basic-robot-unity"
+  },
+  "next": {
+    "title": "Module 2 Exercises - Simulation Practical Applications",
+    "permalink": "/module-2-exercises"
+  }
+}

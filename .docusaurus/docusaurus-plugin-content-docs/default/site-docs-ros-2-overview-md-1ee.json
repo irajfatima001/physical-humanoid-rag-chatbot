@@ -1,0 +1,54 @@
+{
+  "id": "ros2-overview",
+  "title": "ROS2 Overview",
+  "description": "Introduction to Robot Operating System 2 (ROS2) for Physical AI",
+  "source": "@site/docs/ros2-overview.md",
+  "sourceDirName": ".",
+  "slug": "/ros2-overview",
+  "permalink": "/ros2-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/ros2-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "middleware",
+      "permalink": "/tags/middleware"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "ROS2 Overview",
+    "description": "Introduction to Robot Operating System 2 (ROS2) for Physical AI",
+    "tags": [
+      "ros2",
+      "robotics",
+      "middleware",
+      "communication"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Simulation Overview",
+    "permalink": "/simulation-overview"
+  },
+  "next": {
+    "title": "Gazebo Overview",
+    "permalink": "/gazebo-overview"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "module-4-chapter-4-humanoid-capstone",
+  "title": "Module 4 Chapter 4 - Humanoid Capstone Integration",
+  "description": "Integrating all concepts in a humanoid robotics capstone",
+  "source": "@site/docs/module-4-chapter-4-humanoid-capstone.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-chapter-4-humanoid-capstone",
+  "permalink": "/module-4-chapter-4-humanoid-capstone",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-chapter-4-humanoid-capstone.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "capstone",
+      "permalink": "/tags/capstone"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Chapter 4 - Humanoid Capstone Integration",
+    "description": "Integrating all concepts in a humanoid robotics capstone",
+    "tags": [
+      "humanoid",
+      "capstone",
+      "integration",
+      "robotics",
+      "multimodal"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Chapter 3 - Multimodal Control Systems",
+    "permalink": "/module-4-chapter-3-multimodal-control"
+  },
+  "next": {
+    "title": "Module 4 - Lesson 1 - Introduction to Vision-Language-Action Systems",
+    "permalink": "/module-4-lesson-1-vla-intro"
+  }
+}

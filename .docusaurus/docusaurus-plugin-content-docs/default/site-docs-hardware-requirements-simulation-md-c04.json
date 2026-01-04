@@ -1,0 +1,66 @@
+{
+  "id": "hardware-requirements-simulation",
+  "title": "Hardware Requirements for Simulation",
+  "description": "Hardware requirements for Gazebo and Unity simulation environments",
+  "source": "@site/docs/hardware-requirements-simulation.md",
+  "sourceDirName": ".",
+  "slug": "/hardware-requirements-simulation",
+  "permalink": "/hardware-requirements-simulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/hardware-requirements-simulation.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "hardware",
+      "permalink": "/tags/hardware"
+    },
+    {
+      "inline": true,
+      "label": "requirements",
+      "permalink": "/tags/requirements"
+    },
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "unity",
+      "permalink": "/tags/unity"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Hardware Requirements for Simulation",
+    "description": "Hardware requirements for Gazebo and Unity simulation environments",
+    "tags": [
+      "simulation",
+      "hardware",
+      "requirements",
+      "gazebo",
+      "unity",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - References",
+    "permalink": "/module-2-references"
+  },
+  "next": {
+    "title": "Module 3 - NVIDIA Isaac AI-Robot Brain",
+    "permalink": "/module-3-nvidia-isaac"
+  }
+}

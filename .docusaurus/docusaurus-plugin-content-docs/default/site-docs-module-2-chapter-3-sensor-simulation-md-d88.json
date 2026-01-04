@@ -1,0 +1,60 @@
+{
+  "id": "module-2-chapter-3-sensor-simulation",
+  "title": "Module 2 Chapter 3 - Sensor Simulation",
+  "description": "Implementing and calibrating sensor simulation in Gazebo",
+  "source": "@site/docs/module-2-chapter-3-sensor-simulation.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-chapter-3-sensor-simulation",
+  "permalink": "/module-2-chapter-3-sensor-simulation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-chapter-3-sensor-simulation.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "sensors",
+      "permalink": "/tags/sensors"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 2 Chapter 3 - Sensor Simulation",
+    "description": "Implementing and calibrating sensor simulation in Gazebo",
+    "tags": [
+      "gazebo",
+      "sensors",
+      "simulation",
+      "robotics",
+      "perception"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 Chapter 2 - Environment Building and Modeling",
+    "permalink": "/module-2-chapter-2-environment-building"
+  },
+  "next": {
+    "title": "Module 2 Chapter 4 - Unity High-Fidelity Simulation",
+    "permalink": "/module-2-chapter-4-unity-high-fidelity"
+  }
+}

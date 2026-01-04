@@ -1,0 +1,28 @@
+{
+  "id": "module-1-exercise-1-pub-sub",
+  "title": "Exercise 1.1 - Basic Publisher/Subscriber",
+  "description": "Objective",
+  "source": "@site/docs/module-1-exercise-1-pub-sub.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-exercise-1-pub-sub",
+  "permalink": "/module-1-exercise-1-pub-sub",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-exercise-1-pub-sub.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "title": "Exercise 1.1 - Basic Publisher/Subscriber",
+    "sidebar_position": 7
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Lesson 1.4 - Parameters and Launch Files",
+    "permalink": "/module-1-lesson-4-parameters-launch"
+  },
+  "next": {
+    "title": "Exercise 1.2 - Service Integration",
+    "permalink": "/module-1-exercise-2-service"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-2-references",
+  "title": "Module 2 - References",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-references.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-references",
+  "permalink": "/module-2-references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-references.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 20,
+  "frontMatter": {
+    "title": "Module 2 - References",
+    "sidebar_position": 20
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 Summary - Simulation for Physical AI",
+    "permalink": "/module-2-summary"
+  },
+  "next": {
+    "title": "Hardware Requirements for Simulation",
+    "permalink": "/hardware-requirements-simulation"
+  }
+}

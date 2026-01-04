@@ -1,0 +1,60 @@
+{
+  "id": "module-3-summary",
+  "title": "Module 3 Summary - NVIDIA Isaac for AI Robotics",
+  "description": "Summary of Isaac platform and AI robotics applications",
+  "source": "@site/docs/module-3-summary.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-summary",
+  "permalink": "/module-3-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-summary.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "summary",
+      "permalink": "/tags/summary"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 Summary - NVIDIA Isaac for AI Robotics",
+    "description": "Summary of Isaac platform and AI robotics applications",
+    "tags": [
+      "isaac",
+      "ai",
+      "robotics",
+      "summary",
+      "perception"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Exercises - Isaac AI-Robotics Applications",
+    "permalink": "/module-3-exercises"
+  },
+  "next": {
+    "title": "Module 3 - References",
+    "permalink": "/module-3-references"
+  }
+}

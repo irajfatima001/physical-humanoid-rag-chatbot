@@ -1,0 +1,54 @@
+{
+  "id": "week-06-gazebo-setup",
+  "title": "Week 6 - Gazebo Setup and Basic Simulation",
+  "description": "Setting up Gazebo simulation environment for robotics",
+  "source": "@site/docs/week-06-gazebo-setup.md",
+  "sourceDirName": ".",
+  "slug": "/week-06-gazebo-setup",
+  "permalink": "/week-06-gazebo-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-06-gazebo-setup.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "physics",
+      "permalink": "/tags/physics"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 6 - Gazebo Setup and Basic Simulation",
+    "description": "Setting up Gazebo simulation environment for robotics",
+    "tags": [
+      "gazebo",
+      "simulation",
+      "physics",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 5 - ROS2 Actions and Services",
+    "permalink": "/week-05-ros2-actions-services"
+  },
+  "next": {
+    "title": "Week 7 - Unity Visualization and Simulation",
+    "permalink": "/week-07-unity-visualization"
+  }
+}

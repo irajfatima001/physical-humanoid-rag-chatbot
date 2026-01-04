@@ -1,0 +1,28 @@
+{
+  "id": "module-4-exercise-3-complete-vla-system",
+  "title": "Module 4 - Exercise 3 - Complete VLA System Implementation",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-exercise-3-complete-vla-system.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-exercise-3-complete-vla-system",
+  "permalink": "/module-4-exercise-3-complete-vla-system",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-exercise-3-complete-vla-system.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 41,
+  "frontMatter": {
+    "title": "Module 4 - Exercise 3 - Complete VLA System Implementation",
+    "sidebar_position": 41
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Exercise 2 - Object Recognition with Voice Command",
+    "permalink": "/module-4-exercise-2-object-recognition-voice"
+  },
+  "next": {
+    "title": "Module 4 Exercises - Vision-Language-Action Applications",
+    "permalink": "/module-4-exercises"
+  }
+}

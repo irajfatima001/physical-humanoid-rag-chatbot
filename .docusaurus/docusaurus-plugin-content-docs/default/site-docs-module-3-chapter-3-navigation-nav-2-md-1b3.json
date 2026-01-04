@@ -1,0 +1,60 @@
+{
+  "id": "module-3-chapter-3-navigation-nav2",
+  "title": "Module 3 Chapter 3 - Navigation and Nav2",
+  "description": "Implementing robot navigation with NVIDIA Isaac and Nav2",
+  "source": "@site/docs/module-3-chapter-3-navigation-nav2.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-chapter-3-navigation-nav2",
+  "permalink": "/module-3-chapter-3-navigation-nav2",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-chapter-3-navigation-nav2.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "navigation",
+      "permalink": "/tags/navigation"
+    },
+    {
+      "inline": true,
+      "label": "nav2",
+      "permalink": "/tags/nav-2"
+    },
+    {
+      "inline": true,
+      "label": "path-planning",
+      "permalink": "/tags/path-planning"
+    },
+    {
+      "inline": true,
+      "label": "localization",
+      "permalink": "/tags/localization"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 Chapter 3 - Navigation and Nav2",
+    "description": "Implementing robot navigation with NVIDIA Isaac and Nav2",
+    "tags": [
+      "navigation",
+      "nav2",
+      "path-planning",
+      "localization",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Chapter 2 - Isaac ROS Integration",
+    "permalink": "/module-3-chapter-2-isaac-ros"
+  },
+  "next": {
+    "title": "Module 3 Chapter 4 - Perception and AI Algorithms",
+    "permalink": "/module-3-chapter-4-perception-ai"
+  }
+}

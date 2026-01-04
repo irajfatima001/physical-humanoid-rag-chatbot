@@ -1,0 +1,28 @@
+{
+  "id": "module-3-lesson-4-planning-navigation",
+  "title": "Module 3 - Lesson 4 - Planning and Navigation in Isaac",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-lesson-4-planning-navigation.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-lesson-4-planning-navigation",
+  "permalink": "/module-3-lesson-4-planning-navigation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-lesson-4-planning-navigation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 26,
+  "frontMatter": {
+    "title": "Module 3 - Lesson 4 - Planning and Navigation in Isaac",
+    "sidebar_position": 26
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - Lesson 3 - Perception Algorithms in Isaac",
+    "permalink": "/module-3-lesson-3-perception-algorithms"
+  },
+  "next": {
+    "title": "Module 3 - Lesson 5 - Control Systems in Isaac",
+    "permalink": "/module-3-lesson-5-control-systems"
+  }
+}

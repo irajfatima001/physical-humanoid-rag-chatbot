@@ -1,0 +1,60 @@
+{
+  "id": "module-4-exercises",
+  "title": "Module 4 Exercises - Vision-Language-Action Applications",
+  "description": "Exercises for the VLA module in Physical AI & Humanoid Robotics",
+  "source": "@site/docs/module-4-exercises.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-exercises",
+  "permalink": "/module-4-exercises",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-exercises.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "exercises",
+      "permalink": "/tags/exercises"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Exercises - Vision-Language-Action Applications",
+    "description": "Exercises for the VLA module in Physical AI & Humanoid Robotics",
+    "tags": [
+      "vla",
+      "multimodal",
+      "exercises",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Exercise 3 - Complete VLA System Implementation",
+    "permalink": "/module-4-exercise-3-complete-vla-system"
+  },
+  "next": {
+    "title": "Module 4 Summary - Vision-Language-Action Integration",
+    "permalink": "/module-4-summary"
+  }
+}

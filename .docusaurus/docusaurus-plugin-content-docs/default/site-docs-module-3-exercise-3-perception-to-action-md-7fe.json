@@ -1,0 +1,28 @@
+{
+  "id": "module-3-exercise-3-perception-to-action",
+  "title": "Module 3 - Exercise 3 - Complete Perception-to-Action Pipeline",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-exercise-3-perception-to-action.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-exercise-3-perception-to-action",
+  "permalink": "/module-3-exercise-3-perception-to-action",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-exercise-3-perception-to-action.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 30,
+  "frontMatter": {
+    "title": "Module 3 - Exercise 3 - Complete Perception-to-Action Pipeline",
+    "sidebar_position": 30
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - Exercise 2 - Path Planning with Isaac",
+    "permalink": "/module-3-exercise-2-path-planning"
+  },
+  "next": {
+    "title": "Module 3 Exercises - Isaac AI-Robotics Applications",
+    "permalink": "/module-3-exercises"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-1-lesson-1-ros2-intro",
+  "title": "Lesson 1.1 - ROS2 Introduction",
+  "description": "Learning Objectives",
+  "source": "@site/docs/module-1-lesson-1-ros2-intro.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-lesson-1-ros2-intro",
+  "permalink": "/module-1-lesson-1-ros2-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-lesson-1-ros2-intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Lesson 1.1 - ROS2 Introduction",
+    "sidebar_position": 3
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Chapter 4 - ROS2 Python Integration",
+    "permalink": "/module-1-chapter-4-ros2-python-integration"
+  },
+  "next": {
+    "title": "Lesson 1.2 - Nodes and Topics",
+    "permalink": "/module-1-lesson-2-nodes-topics"
+  }
+}

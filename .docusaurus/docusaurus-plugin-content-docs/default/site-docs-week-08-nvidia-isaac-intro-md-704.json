@@ -1,0 +1,60 @@
+{
+  "id": "week-08-nvidia-isaac-intro",
+  "title": "Week 8 - NVIDIA Isaac Introduction",
+  "description": "Introduction to NVIDIA Isaac platform for AI-powered robotics",
+  "source": "@site/docs/week-08-nvidia-isaac-intro.md",
+  "sourceDirName": ".",
+  "slug": "/week-08-nvidia-isaac-intro",
+  "permalink": "/week-08-nvidia-isaac-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-08-nvidia-isaac-intro.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "nvidia",
+      "permalink": "/tags/nvidia"
+    },
+    {
+      "inline": true,
+      "label": "ai-robotics",
+      "permalink": "/tags/ai-robotics"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "navigation",
+      "permalink": "/tags/navigation"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 8 - NVIDIA Isaac Introduction",
+    "description": "Introduction to NVIDIA Isaac platform for AI-powered robotics",
+    "tags": [
+      "isaac",
+      "nvidia",
+      "ai-robotics",
+      "perception",
+      "navigation"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 7 - Unity Visualization and Simulation",
+    "permalink": "/week-07-unity-visualization"
+  },
+  "next": {
+    "title": "Week 9 - Isaac Perception Systems",
+    "permalink": "/week-09-isaac-perception"
+  }
+}

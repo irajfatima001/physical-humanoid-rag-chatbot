@@ -1,0 +1,28 @@
+{
+  "id": "module-3-lesson-2-isaac-ros",
+  "title": "Module 3 - Lesson 2 - Isaac ROS Integration",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-lesson-2-isaac-ros.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-lesson-2-isaac-ros",
+  "permalink": "/module-3-lesson-2-isaac-ros",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-lesson-2-isaac-ros.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 24,
+  "frontMatter": {
+    "title": "Module 3 - Lesson 2 - Isaac ROS Integration",
+    "sidebar_position": 24
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - Lesson 1 - Introduction to NVIDIA Isaac",
+    "permalink": "/module-3-lesson-1-isaac-intro"
+  },
+  "next": {
+    "title": "Module 3 - Lesson 3 - Perception Algorithms in Isaac",
+    "permalink": "/module-3-lesson-3-perception-algorithms"
+  }
+}

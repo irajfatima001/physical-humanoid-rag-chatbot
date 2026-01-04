@@ -1,0 +1,136 @@
+.modulesSection {
+  padding: 2rem 0; /* Reduced padding */
+  width: 100%;
+  background-color: var(--ifm-color-gray-100);
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.sectionHeader h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-color-primary);
+}
+
+.sectionHeader p {
+  font-size: 1.2rem;
+  color: var(--ifm-color-gray-600);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.moduleCard {
+  margin-bottom: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+
+}
+
+/* Ensure column items stretch to full height */
+.col {
+  display: flex;
+  align-items: stretch !important;
+}
+
+.moduleCardLink {
+  text-decoration: none;
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.moduleCardInner {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;         
+  height: 100%;         /* Force card to fill col height */
+  box-sizing: border-box;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--ifm-color-gray-200);
+  transition: all 0.3s ease;
+}
+
+.moduleCardInner:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: var(--ifm-color-primary-light);
+}
+
+.emoji {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.moduleTitle {
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+
+.moduleDescription {
+  color: var(--ifm-color-gray-700);
+  margin-bottom: 1.5rem;
+  flex-grow: 1; /* Ensures equal distribution of available space */
+}
+
+.readMore {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: auto;
+}
+
+.readMore::after {
+  content: "→";
+  margin-left: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.moduleCardInner:hover .readMore::after {
+  transform: translateX(4px);
+}
+
+@media screen and (max-width: 996px) {
+  .moduleCard {
+    margin-bottom: 1.5rem;
+  }
+
+  .moduleCardInner {
+    padding: 1.25rem;
+  }
+
+  .sectionHeader h2 {
+    font-size: 2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .moduleCard {
+    margin-bottom: 1rem;
+  }
+
+  .sectionHeader {
+    margin-bottom: 1.5rem;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.75rem;
+  }
+
+  .moduleTitle {
+    font-size: 1.25rem;
+  }
+
+  .moduleDescription {
+    font-size: 0.95rem;
+  }
+}

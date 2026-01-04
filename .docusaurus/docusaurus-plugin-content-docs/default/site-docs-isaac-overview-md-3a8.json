@@ -1,0 +1,60 @@
+{
+  "id": "isaac-overview",
+  "title": "NVIDIA Isaac Overview",
+  "description": "Introduction to NVIDIA Isaac platform for AI-powered robotics",
+  "source": "@site/docs/isaac-overview.md",
+  "sourceDirName": ".",
+  "slug": "/isaac-overview",
+  "permalink": "/isaac-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/isaac-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "nvidia",
+      "permalink": "/tags/nvidia"
+    },
+    {
+      "inline": true,
+      "label": "ai-robotics",
+      "permalink": "/tags/ai-robotics"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "navigation",
+      "permalink": "/tags/navigation"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "NVIDIA Isaac Overview",
+    "description": "Introduction to NVIDIA Isaac platform for AI-powered robotics",
+    "tags": [
+      "isaac",
+      "nvidia",
+      "ai-robotics",
+      "perception",
+      "navigation"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Unity Overview",
+    "permalink": "/unity-overview"
+  },
+  "next": {
+    "title": "Vision-Language-Action (VLA) Overview",
+    "permalink": "/vla-overview"
+  }
+}

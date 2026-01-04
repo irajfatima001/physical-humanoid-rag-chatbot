@@ -1,0 +1,28 @@
+{
+  "id": "module-3-lesson-1-isaac-intro",
+  "title": "Module 3 - Lesson 1 - Introduction to NVIDIA Isaac",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-lesson-1-isaac-intro.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-lesson-1-isaac-intro",
+  "permalink": "/module-3-lesson-1-isaac-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-lesson-1-isaac-intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 23,
+  "frontMatter": {
+    "title": "Module 3 - Lesson 1 - Introduction to NVIDIA Isaac",
+    "sidebar_position": 23
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Chapter 4 - Perception and AI Algorithms",
+    "permalink": "/module-3-chapter-4-perception-ai"
+  },
+  "next": {
+    "title": "Module 3 - Lesson 2 - Isaac ROS Integration",
+    "permalink": "/module-3-lesson-2-isaac-ros"
+  }
+}

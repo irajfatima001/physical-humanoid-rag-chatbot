@@ -1,0 +1,54 @@
+{
+  "id": "vla-overview",
+  "title": "Vision-Language-Action (VLA) Overview",
+  "description": "Introduction to Vision-Language-Action systems in Physical AI",
+  "source": "@site/docs/vla-overview.md",
+  "sourceDirName": ".",
+  "slug": "/vla-overview",
+  "permalink": "/vla-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/vla-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "vision-language-action",
+      "permalink": "/tags/vision-language-action"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Vision-Language-Action (VLA) Overview",
+    "description": "Introduction to Vision-Language-Action systems in Physical AI",
+    "tags": [
+      "vla",
+      "vision-language-action",
+      "multimodal",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "NVIDIA Isaac Overview",
+    "permalink": "/isaac-overview"
+  },
+  "next": {
+    "title": "References",
+    "permalink": "/references"
+  }
+}

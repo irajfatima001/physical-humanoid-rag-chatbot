@@ -1,0 +1,28 @@
+{
+  "id": "module-2-lesson-3-unity-setup",
+  "title": "Module 2 - Lesson 3 - Unity Environment Setup",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-lesson-3-unity-setup.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-lesson-3-unity-setup",
+  "permalink": "/module-2-lesson-3-unity-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-lesson-3-unity-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "title": "Module 2 - Lesson 3 - Unity Environment Setup",
+    "sidebar_position": 14
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Lesson 2 - Gazebo Environment Setup",
+    "permalink": "/module-2-lesson-2-gazebo-setup"
+  },
+  "next": {
+    "title": "Module 2 - Lesson 4 - Robot Modeling in Simulation",
+    "permalink": "/module-2-lesson-4-robot-modeling"
+  }
+}

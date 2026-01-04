@@ -1,0 +1,28 @@
+{
+  "id": "module-2-lesson-2-gazebo-setup",
+  "title": "Module 2 - Lesson 2 - Gazebo Environment Setup",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-lesson-2-gazebo-setup.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-lesson-2-gazebo-setup",
+  "permalink": "/module-2-lesson-2-gazebo-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-lesson-2-gazebo-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 13,
+  "frontMatter": {
+    "title": "Module 2 - Lesson 2 - Gazebo Environment Setup",
+    "sidebar_position": 13
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 - Lesson 1 - Introduction to Digital Twins",
+    "permalink": "/module-2-lesson-1-digital-twins-intro"
+  },
+  "next": {
+    "title": "Module 2 - Lesson 3 - Unity Environment Setup",
+    "permalink": "/module-2-lesson-3-unity-setup"
+  }
+}

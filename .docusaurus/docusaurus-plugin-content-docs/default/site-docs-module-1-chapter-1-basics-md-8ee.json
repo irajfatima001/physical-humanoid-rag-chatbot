@@ -1,0 +1,54 @@
+{
+  "id": "module-1-chapter-1-basics",
+  "title": "Module 1 Chapter 1 - ROS2 Basics",
+  "description": "Introduction to Robot Operating System 2 fundamentals",
+  "source": "@site/docs/module-1-chapter-1-basics.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-chapter-1-basics",
+  "permalink": "/module-1-chapter-1-basics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-chapter-1-basics.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "basics",
+      "permalink": "/tags/basics"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    },
+    {
+      "inline": true,
+      "label": "middleware",
+      "permalink": "/tags/middleware"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 Chapter 1 - ROS2 Basics",
+    "description": "Introduction to Robot Operating System 2 fundamentals",
+    "tags": [
+      "ros2",
+      "basics",
+      "communication",
+      "middleware"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 - Robotic Nervous System (ROS2)",
+    "permalink": "/module-1-ros2"
+  },
+  "next": {
+    "title": "Module 1 Chapter 2 - ROS2 Nodes, Topics, and Services",
+    "permalink": "/module-1-chapter-2-nodes-topics-services"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "module-1-chapter-3-urdf-for-humanoids",
+  "title": "Module 1 Chapter 3 - URDF for Humanoids",
+  "description": "Creating Unified Robot Description Format files for humanoid robots",
+  "source": "@site/docs/module-1-chapter-3-urdf-for-humanoids.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-chapter-3-urdf-for-humanoids",
+  "permalink": "/module-1-chapter-3-urdf-for-humanoids",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-chapter-3-urdf-for-humanoids.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "urdf",
+      "permalink": "/tags/urdf"
+    },
+    {
+      "inline": true,
+      "label": "robot-modeling",
+      "permalink": "/tags/robot-modeling"
+    },
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "kinematics",
+      "permalink": "/tags/kinematics"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 Chapter 3 - URDF for Humanoids",
+    "description": "Creating Unified Robot Description Format files for humanoid robots",
+    "tags": [
+      "urdf",
+      "robot-modeling",
+      "humanoid",
+      "kinematics",
+      "simulation"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Chapter 2 - ROS2 Nodes, Topics, and Services",
+    "permalink": "/module-1-chapter-2-nodes-topics-services"
+  },
+  "next": {
+    "title": "Module 1 Chapter 4 - ROS2 Python Integration",
+    "permalink": "/module-1-chapter-4-ros2-python-integration"
+  }
+}

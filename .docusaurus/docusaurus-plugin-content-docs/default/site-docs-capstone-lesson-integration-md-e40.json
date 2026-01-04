@@ -1,0 +1,60 @@
+{
+  "id": "capstone-lesson-integration",
+  "title": "Capstone Lesson - Multi-module Integration",
+  "description": "Integrating concepts from all modules for comprehensive Physical AI systems",
+  "source": "@site/docs/capstone-lesson-integration.md",
+  "sourceDirName": ".",
+  "slug": "/capstone-lesson-integration",
+  "permalink": "/capstone-lesson-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/capstone-lesson-integration.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "capstone",
+      "permalink": "/tags/capstone"
+    },
+    {
+      "inline": true,
+      "label": "multi-module",
+      "permalink": "/tags/multi-module"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Capstone Lesson - Multi-module Integration",
+    "description": "Integrating concepts from all modules for comprehensive Physical AI systems",
+    "tags": [
+      "integration",
+      "capstone",
+      "multi-module",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Capstone Project",
+    "permalink": "/capstone-project"
+  },
+  "next": {
+    "title": "Capstone Exercise - Autonomous Humanoid Simulation",
+    "permalink": "/capstone-exercise-autonomous-humanoid"
+  }
+}

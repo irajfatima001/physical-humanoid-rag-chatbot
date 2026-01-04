@@ -1,0 +1,28 @@
+{
+  "id": "module-4-exercise-2-object-recognition-voice",
+  "title": "Module 4 - Exercise 2 - Object Recognition with Voice Command",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-exercise-2-object-recognition-voice.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-exercise-2-object-recognition-voice",
+  "permalink": "/module-4-exercise-2-object-recognition-voice",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-exercise-2-object-recognition-voice.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 40,
+  "frontMatter": {
+    "title": "Module 4 - Exercise 2 - Object Recognition with Voice Command",
+    "sidebar_position": 40
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Exercise 1 - Basic Voice Command Processing",
+    "permalink": "/module-4-exercise-1-voice-command"
+  },
+  "next": {
+    "title": "Module 4 - Exercise 3 - Complete VLA System Implementation",
+    "permalink": "/module-4-exercise-3-complete-vla-system"
+  }
+}

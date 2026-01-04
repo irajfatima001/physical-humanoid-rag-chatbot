@@ -1,0 +1,54 @@
+{
+  "id": "week-03-ros2-architecture",
+  "title": "Week 3 - ROS2 Architecture",
+  "description": "Understanding the Robot Operating System 2 architecture and components",
+  "source": "@site/docs/week-03-ros2-architecture.md",
+  "sourceDirName": ".",
+  "slug": "/week-03-ros2-architecture",
+  "permalink": "/week-03-ros2-architecture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-03-ros2-architecture.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "architecture",
+      "permalink": "/tags/architecture"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    },
+    {
+      "inline": true,
+      "label": "middleware",
+      "permalink": "/tags/middleware"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 3 - ROS2 Architecture",
+    "description": "Understanding the Robot Operating System 2 architecture and components",
+    "tags": [
+      "ros2",
+      "architecture",
+      "communication",
+      "middleware"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 2 - Embodied Intelligence",
+    "permalink": "/week-02-embodied-intelligence"
+  },
+  "next": {
+    "title": "Week 4 - ROS2 Packages and Python Integration",
+    "permalink": "/week-04-ros2-packages-python"
+  }
+}

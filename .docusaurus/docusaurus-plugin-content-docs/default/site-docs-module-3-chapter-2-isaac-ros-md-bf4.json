@@ -1,0 +1,60 @@
+{
+  "id": "module-3-chapter-2-isaac-ros",
+  "title": "Module 3 Chapter 2 - Isaac ROS Integration",
+  "description": "Integrating Isaac Sim with ROS2 for robotics applications",
+  "source": "@site/docs/module-3-chapter-2-isaac-ros.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-chapter-2-isaac-ros",
+  "permalink": "/module-3-chapter-2-isaac-ros",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-chapter-2-isaac-ros.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "ros",
+      "permalink": "/tags/ros"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 3 Chapter 2 - Isaac ROS Integration",
+    "description": "Integrating Isaac Sim with ROS2 for robotics applications",
+    "tags": [
+      "isaac",
+      "ros",
+      "integration",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Chapter 1 - Isaac Sim Fundamentals",
+    "permalink": "/module-3-chapter-1-isaac-sim"
+  },
+  "next": {
+    "title": "Module 3 Chapter 3 - Navigation and Nav2",
+    "permalink": "/module-3-chapter-3-navigation-nav2"
+  }
+}

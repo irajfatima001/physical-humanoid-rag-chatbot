@@ -1,0 +1,66 @@
+{
+  "id": "module-4-chapter-2-cognitive-planning-llms",
+  "title": "Module 4 Chapter 2 - Cognitive Planning and LLMs",
+  "description": "Implementing cognitive planning with large language models",
+  "source": "@site/docs/module-4-chapter-2-cognitive-planning-llms.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-chapter-2-cognitive-planning-llms",
+  "permalink": "/module-4-chapter-2-cognitive-planning-llms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-chapter-2-cognitive-planning-llms.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "llm",
+      "permalink": "/tags/llm"
+    },
+    {
+      "inline": true,
+      "label": "planning",
+      "permalink": "/tags/planning"
+    },
+    {
+      "inline": true,
+      "label": "cognitive",
+      "permalink": "/tags/cognitive"
+    },
+    {
+      "inline": true,
+      "label": "reasoning",
+      "permalink": "/tags/reasoning"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 4 Chapter 2 - Cognitive Planning and LLMs",
+    "description": "Implementing cognitive planning with large language models",
+    "tags": [
+      "llm",
+      "planning",
+      "cognitive",
+      "reasoning",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 Chapter 1 - Voice-to-Action Systems",
+    "permalink": "/module-4-chapter-1-voice-to-action"
+  },
+  "next": {
+    "title": "Module 4 Chapter 3 - Multimodal Control Systems",
+    "permalink": "/module-4-chapter-3-multimodal-control"
+  }
+}

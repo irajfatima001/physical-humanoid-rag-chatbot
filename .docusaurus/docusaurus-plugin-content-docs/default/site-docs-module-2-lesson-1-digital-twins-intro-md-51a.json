@@ -1,0 +1,28 @@
+{
+  "id": "module-2-lesson-1-digital-twins-intro",
+  "title": "Module 2 - Lesson 1 - Introduction to Digital Twins",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-2-lesson-1-digital-twins-intro.md",
+  "sourceDirName": ".",
+  "slug": "/module-2-lesson-1-digital-twins-intro",
+  "permalink": "/module-2-lesson-1-digital-twins-intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-2-lesson-1-digital-twins-intro.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "title": "Module 2 - Lesson 1 - Introduction to Digital Twins",
+    "sidebar_position": 12
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 2 Chapter 4 - Unity High-Fidelity Simulation",
+    "permalink": "/module-2-chapter-4-unity-high-fidelity"
+  },
+  "next": {
+    "title": "Module 2 - Lesson 2 - Gazebo Environment Setup",
+    "permalink": "/module-2-lesson-2-gazebo-setup"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lesson-template",
+  "title": "Lesson Template",
+  "description": "Template for creating lessons in the Physical AI & Humanoid Robotics curriculum",
+  "source": "@site/docs/lesson-template.md",
+  "sourceDirName": ".",
+  "slug": "/lesson-template",
+  "permalink": "/lesson-template",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/lesson-template.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "template",
+      "permalink": "/tags/template"
+    },
+    {
+      "inline": true,
+      "label": "lesson",
+      "permalink": "/tags/lesson"
+    },
+    {
+      "inline": true,
+      "label": "education",
+      "permalink": "/tags/education"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Lesson Template",
+    "description": "Template for creating lessons in the Physical AI & Humanoid Robotics curriculum",
+    "tags": [
+      "template",
+      "lesson",
+      "education",
+      "robotics"
+    ]
+  }
+}

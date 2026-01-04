@@ -1,0 +1,28 @@
+{
+  "id": "module-3-references",
+  "title": "Module 3 - References",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-references.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-references",
+  "permalink": "/module-3-references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-references.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 31,
+  "frontMatter": {
+    "title": "Module 3 - References",
+    "sidebar_position": 31
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 Summary - NVIDIA Isaac for AI Robotics",
+    "permalink": "/module-3-summary"
+  },
+  "next": {
+    "title": "Hardware Requirements for Isaac",
+    "permalink": "/hardware-requirements-isaac"
+  }
+}

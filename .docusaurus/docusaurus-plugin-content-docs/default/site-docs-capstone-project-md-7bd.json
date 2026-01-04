@@ -1,0 +1,60 @@
+{
+  "id": "capstone-project",
+  "title": "Capstone Project",
+  "description": "Integrating all course concepts in a Physical AI & Humanoid Robotics project",
+  "source": "@site/docs/capstone-project.md",
+  "sourceDirName": ".",
+  "slug": "/capstone-project",
+  "permalink": "/capstone-project",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/capstone-project.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "capstone",
+      "permalink": "/tags/capstone"
+    },
+    {
+      "inline": true,
+      "label": "integration",
+      "permalink": "/tags/integration"
+    },
+    {
+      "inline": true,
+      "label": "humanoid",
+      "permalink": "/tags/humanoid"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Capstone Project",
+    "description": "Integrating all course concepts in a Physical AI & Humanoid Robotics project",
+    "tags": [
+      "capstone",
+      "integration",
+      "humanoid",
+      "robotics",
+      "ai"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Hardware Requirements for VLA Systems",
+    "permalink": "/hardware-requirements-vla"
+  },
+  "next": {
+    "title": "Capstone Lesson - Multi-module Integration",
+    "permalink": "/capstone-lesson-integration"
+  }
+}

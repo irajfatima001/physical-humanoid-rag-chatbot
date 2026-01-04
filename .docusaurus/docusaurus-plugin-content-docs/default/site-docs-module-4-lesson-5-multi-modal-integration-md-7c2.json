@@ -1,0 +1,28 @@
+{
+  "id": "module-4-lesson-5-multi-modal-integration",
+  "title": "Module 4 - Lesson 5 - Multi-Modal Integration",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-4-lesson-5-multi-modal-integration.md",
+  "sourceDirName": ".",
+  "slug": "/module-4-lesson-5-multi-modal-integration",
+  "permalink": "/module-4-lesson-5-multi-modal-integration",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-4-lesson-5-multi-modal-integration.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 38,
+  "frontMatter": {
+    "title": "Module 4 - Lesson 5 - Multi-Modal Integration",
+    "sidebar_position": 38
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - Lesson 4 - Action Execution Systems",
+    "permalink": "/module-4-lesson-4-action-execution"
+  },
+  "next": {
+    "title": "Module 4 - Exercise 1 - Basic Voice Command Processing",
+    "permalink": "/module-4-exercise-1-voice-command"
+  }
+}

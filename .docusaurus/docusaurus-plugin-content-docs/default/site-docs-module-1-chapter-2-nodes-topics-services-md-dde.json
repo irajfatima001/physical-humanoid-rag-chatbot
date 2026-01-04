@@ -1,0 +1,60 @@
+{
+  "id": "module-1-chapter-2-nodes-topics-services",
+  "title": "Module 1 Chapter 2 - ROS2 Nodes, Topics, and Services",
+  "description": "Advanced ROS2 communication patterns and implementation",
+  "source": "@site/docs/module-1-chapter-2-nodes-topics-services.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-chapter-2-nodes-topics-services",
+  "permalink": "/module-1-chapter-2-nodes-topics-services",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-chapter-2-nodes-topics-services.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "nodes",
+      "permalink": "/tags/nodes"
+    },
+    {
+      "inline": true,
+      "label": "topics",
+      "permalink": "/tags/topics"
+    },
+    {
+      "inline": true,
+      "label": "services",
+      "permalink": "/tags/services"
+    },
+    {
+      "inline": true,
+      "label": "communication",
+      "permalink": "/tags/communication"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 Chapter 2 - ROS2 Nodes, Topics, and Services",
+    "description": "Advanced ROS2 communication patterns and implementation",
+    "tags": [
+      "ros2",
+      "nodes",
+      "topics",
+      "services",
+      "communication"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Chapter 1 - ROS2 Basics",
+    "permalink": "/module-1-chapter-1-basics"
+  },
+  "next": {
+    "title": "Module 1 Chapter 3 - URDF for Humanoids",
+    "permalink": "/module-1-chapter-3-urdf-for-humanoids"
+  }
+}

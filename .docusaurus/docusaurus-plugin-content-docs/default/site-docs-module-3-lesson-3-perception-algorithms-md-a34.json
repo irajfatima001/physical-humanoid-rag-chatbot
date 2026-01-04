@@ -1,0 +1,28 @@
+{
+  "id": "module-3-lesson-3-perception-algorithms",
+  "title": "Module 3 - Lesson 3 - Perception Algorithms in Isaac",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-lesson-3-perception-algorithms.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-lesson-3-perception-algorithms",
+  "permalink": "/module-3-lesson-3-perception-algorithms",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-lesson-3-perception-algorithms.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 25,
+  "frontMatter": {
+    "title": "Module 3 - Lesson 3 - Perception Algorithms in Isaac",
+    "sidebar_position": 25
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - Lesson 2 - Isaac ROS Integration",
+    "permalink": "/module-3-lesson-2-isaac-ros"
+  },
+  "next": {
+    "title": "Module 3 - Lesson 4 - Planning and Navigation in Isaac",
+    "permalink": "/module-3-lesson-4-planning-navigation"
+  }
+}

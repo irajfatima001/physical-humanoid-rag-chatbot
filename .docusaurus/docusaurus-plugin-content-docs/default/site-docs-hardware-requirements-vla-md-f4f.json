@@ -1,0 +1,66 @@
+{
+  "id": "hardware-requirements-vla",
+  "title": "Hardware Requirements for VLA Systems",
+  "description": "Hardware requirements for Vision-Language-Action systems",
+  "source": "@site/docs/hardware-requirements-vla.md",
+  "sourceDirName": ".",
+  "slug": "/hardware-requirements-vla",
+  "permalink": "/hardware-requirements-vla",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/hardware-requirements-vla.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "vla",
+      "permalink": "/tags/vla"
+    },
+    {
+      "inline": true,
+      "label": "hardware",
+      "permalink": "/tags/hardware"
+    },
+    {
+      "inline": true,
+      "label": "requirements",
+      "permalink": "/tags/requirements"
+    },
+    {
+      "inline": true,
+      "label": "multimodal",
+      "permalink": "/tags/multimodal"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Hardware Requirements for VLA Systems",
+    "description": "Hardware requirements for Vision-Language-Action systems",
+    "tags": [
+      "vla",
+      "hardware",
+      "requirements",
+      "multimodal",
+      "ai",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 4 - References",
+    "permalink": "/module-4-references"
+  },
+  "next": {
+    "title": "Capstone Project",
+    "permalink": "/capstone-project"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "gazebo-overview",
+  "title": "Gazebo Overview",
+  "description": "Introduction to Gazebo simulation for robotics and Physical AI",
+  "source": "@site/docs/gazebo-overview.md",
+  "sourceDirName": ".",
+  "slug": "/gazebo-overview",
+  "permalink": "/gazebo-overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/gazebo-overview.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "gazebo",
+      "permalink": "/tags/gazebo"
+    },
+    {
+      "inline": true,
+      "label": "simulation",
+      "permalink": "/tags/simulation"
+    },
+    {
+      "inline": true,
+      "label": "physics",
+      "permalink": "/tags/physics"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Gazebo Overview",
+    "description": "Introduction to Gazebo simulation for robotics and Physical AI",
+    "tags": [
+      "gazebo",
+      "simulation",
+      "physics",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "ROS2 Overview",
+    "permalink": "/ros2-overview"
+  },
+  "next": {
+    "title": "Unity Overview",
+    "permalink": "/unity-overview"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "week-09-isaac-perception",
+  "title": "Week 9 - Isaac Perception Systems",
+  "description": "Implementing AI perception systems using NVIDIA Isaac",
+  "source": "@site/docs/week-09-isaac-perception.md",
+  "sourceDirName": ".",
+  "slug": "/week-09-isaac-perception",
+  "permalink": "/week-09-isaac-perception",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/week-09-isaac-perception.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "isaac",
+      "permalink": "/tags/isaac"
+    },
+    {
+      "inline": true,
+      "label": "perception",
+      "permalink": "/tags/perception"
+    },
+    {
+      "inline": true,
+      "label": "ai",
+      "permalink": "/tags/ai"
+    },
+    {
+      "inline": true,
+      "label": "computer-vision",
+      "permalink": "/tags/computer-vision"
+    },
+    {
+      "inline": true,
+      "label": "sensors",
+      "permalink": "/tags/sensors"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Week 9 - Isaac Perception Systems",
+    "description": "Implementing AI perception systems using NVIDIA Isaac",
+    "tags": [
+      "isaac",
+      "perception",
+      "ai",
+      "computer-vision",
+      "sensors"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Week 8 - NVIDIA Isaac Introduction",
+    "permalink": "/week-08-nvidia-isaac-intro"
+  },
+  "next": {
+    "title": "Week 10 - Sim-to-Real Transfer Techniques",
+    "permalink": "/week-10-sim2real-transfer"
+  }
+}

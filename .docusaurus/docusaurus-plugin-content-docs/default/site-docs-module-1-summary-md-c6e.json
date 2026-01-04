@@ -1,0 +1,54 @@
+{
+  "id": "module-1-summary",
+  "title": "Module 1 Summary - ROS2 for Physical AI",
+  "description": "Summary of ROS2 concepts and applications in Physical AI",
+  "source": "@site/docs/module-1-summary.md",
+  "sourceDirName": ".",
+  "slug": "/module-1-summary",
+  "permalink": "/module-1-summary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-1-summary.md",
+  "tags": [
+    {
+      "inline": true,
+      "label": "ros2",
+      "permalink": "/tags/ros-2"
+    },
+    {
+      "inline": true,
+      "label": "summary",
+      "permalink": "/tags/summary"
+    },
+    {
+      "inline": true,
+      "label": "physical-ai",
+      "permalink": "/tags/physical-ai"
+    },
+    {
+      "inline": true,
+      "label": "robotics",
+      "permalink": "/tags/robotics"
+    }
+  ],
+  "version": "current",
+  "frontMatter": {
+    "title": "Module 1 Summary - ROS2 for Physical AI",
+    "description": "Summary of ROS2 concepts and applications in Physical AI",
+    "tags": [
+      "ros2",
+      "summary",
+      "physical-ai",
+      "robotics"
+    ]
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 1 Exercises - ROS2 Practical Applications",
+    "permalink": "/module-1-exercises"
+  },
+  "next": {
+    "title": "Module 1 - References",
+    "permalink": "/module-1-references"
+  }
+}

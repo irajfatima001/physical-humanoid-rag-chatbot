@@ -1,0 +1,28 @@
+{
+  "id": "module-3-exercise-2-path-planning",
+  "title": "Module 3 - Exercise 2 - Path Planning with Isaac",
+  "description": "This chapter will be written next.",
+  "source": "@site/docs/module-3-exercise-2-path-planning.md",
+  "sourceDirName": ".",
+  "slug": "/module-3-exercise-2-path-planning",
+  "permalink": "/module-3-exercise-2-path-planning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/spackit/physical-ai-textbook/edit/main/docs/module-3-exercise-2-path-planning.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 29,
+  "frontMatter": {
+    "title": "Module 3 - Exercise 2 - Path Planning with Isaac",
+    "sidebar_position": 29
+  },
+  "sidebar": "textbookSidebar",
+  "previous": {
+    "title": "Module 3 - Exercise 1 - Object Detection with Isaac",
+    "permalink": "/module-3-exercise-1-object-detection"
+  },
+  "next": {
+    "title": "Module 3 - Exercise 3 - Complete Perception-to-Action Pipeline",
+    "permalink": "/module-3-exercise-3-perception-to-action"
+  }
+}
